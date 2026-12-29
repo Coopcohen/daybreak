@@ -1,0 +1,796 @@
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Newsflash</title>
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#2C2026"><meta name="description" content="Newsflash, the morning paper."><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/favicon-32.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Newsflash"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preload" href="fonts/spectral-latin-500-italic.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:'Spectral';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/spectral-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Spectral';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/spectral-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Spectral';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/spectral-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Spectral';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/spectral-latin-ext-400-italic.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Spectral';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/spectral-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Spectral';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/spectral-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Spectral';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/spectral-latin-500-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Spectral';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/spectral-latin-ext-500-italic.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Spectral';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/spectral-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Spectral';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/spectral-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}</style>
+<style>
+/* Newsflash. One scale, one radius family, spacing on a 4 px grid. Bottom inset is capped at 34 px: iOS 26 home screen apps report more. */
+:root{
+ --ground:#fbfaf7;--raised:#ffffff;--fill:#f0eee9;--fill2:#e5e2dc;--ink:#1c1a18;--body:#38342f;--sec:#6a645d;--hair:#e4e0d9;
+ --accent:#b3262a;--accent-t:#a32428;--on-accent:#ffffff;--scrim:rgba(20,16,12,.38);--dim:rgba(20,16,12,.10);
+ --t-L:#2E5BB7;--t-LL:#4a74b8;--t-C:#7a7871;--t-LR:#b45252;--t-R:#9b2a2c;
+ --k-L:#6f97e6;--k-LL:#9ebcef;--k-C:#a9a79f;--k-LR:#e8918a;--k-R:#e5584f;
+ --c-bg:transparent;--c-fg:var(--ink);--c-sub:var(--sec);--c-title:var(--accent-t);--c-bar:var(--accent);--c-track:var(--fill2);--c-line:var(--accent);--c-rule:0;
+ --serif:'Spectral',Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Helvetica,Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+ --ease:cubic-bezier(.32,.72,0,1);--spring-zoom:linear(0, 0.024, 0.083, 0.163, 0.251, 0.341, 0.429, 0.511, 0.585, 0.651, 0.709, 0.76, 0.803, 0.839, 0.87, 0.895, 0.916, 0.934, 0.948, 0.959, 0.968, 0.975, 0.981, 0.986, 0.989, 0.992, 0.994, 0.996, 0.997, 1);--dur-zoom:491ms;--spring-press:linear(0, 0.068, 0.207, 0.361, 0.503, 0.623, 0.719, 0.794, 0.851, 0.893, 0.923, 0.946, 0.962, 0.973, 0.981, 0.987, 0.991, 0.994, 0.996, 0.997, 1);--ease-out:cubic-bezier(.2,.8,.2,1);--ease-in:cubic-bezier(.4,0,1,1);
+ --it:env(safe-area-inset-top,0px);--ib:min(env(safe-area-inset-bottom,0px),34px);--il:env(safe-area-inset-left,0px);--ir:env(safe-area-inset-right,0px);
+ --fs:1;--u:calc(var(--fs) * 1rem / 17);
+ --r-s:10px;--r-m:16px;--r-l:20px;--r-img:12px;
+ --bar-bg:color-mix(in srgb,var(--ground) 92%,transparent)}
+:root[data-ground=stone]{--ground:#ebe7e1;--raised:#fffdfa;--fill:#e1dcd4;--fill2:#d6d0c7;--hair:#d4cec5}
+/* 2026-11-18: dark always, in the Newsflash dawn tint (brand/r3): the screens share the launch's colours */
+:root[data-theme=dark]{color-scheme:dark;--ground:#17131A;--raised:#221B21;--fill:#2A2228;--fill2:#362C33;--ink:#ece6df;--body:#d3c9c4;--sec:#a5999f;--hair:#30272D;
+ --accent:#e66a60;--accent-t:#ec7b72;--on-accent:#17131A;--dawn:linear-gradient(#2C2026 0,#221A20 240px,#17131A 460px);--scrim:rgba(0,0,0,.55);--dim:rgba(0,0,0,.4);
+ --t-L:#6f97e6;--t-LL:#9ebcef;--t-C:#a9a79f;--t-LR:#e8918a;--t-R:#e5584f}
+@media (prefers-color-scheme:dark){:root[data-theme=auto]{color-scheme:dark;--ground:#17131A;--raised:#221B21;--fill:#2A2228;--fill2:#362C33;--ink:#ece6df;--body:#d3c9c4;--sec:#a5999f;--hair:#30272D;
+ --accent:#e66a60;--accent-t:#ec7b72;--on-accent:#17131A;--dawn:linear-gradient(#2C2026 0,#221A20 240px,#17131A 460px);--scrim:rgba(0,0,0,.55);--dim:rgba(0,0,0,.4);
+ --t-L:#6f97e6;--t-LL:#9ebcef;--t-C:#a9a79f;--t-LR:#e8918a;--t-R:#e5584f}}
+html{color-scheme:light;font-size:17px;font:-apple-system-body}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;background:var(--ground)}
+body{font-family:var(--serif);font-size:calc(17*var(--u));color:var(--ink);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:inherit}a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+img{display:block;width:100%;object-fit:cover;object-position:50% 32%;background:var(--ph,var(--fill));transition:opacity .25s var(--ease-out)}
+img.ld{opacity:0}
+#app{position:relative;height:100%;max-width:560px;margin:0 auto;overflow:hidden;overflow:clip;background:var(--ground)}
+.view{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--dawn,var(--ground));transition:transform .42s var(--ease)}
+.view:after{content:"";position:absolute;inset:0;background:var(--dim);opacity:0;pointer-events:none;transition:opacity .42s var(--ease)}
+.view.under{transform:translateX(-30%)}.view.under:after{opacity:1}
+.sc{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;padding-bottom:calc(64px + var(--ib))}.sc:focus{outline:0}
+.g{padding-left:max(20px,var(--il));padding-right:max(20px,var(--ir))}
+.kick{font:500 calc(11*var(--u))/1.35 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-t)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%)}
+.tn{font-variant-numeric:tabular-nums lining-nums}
+
+/* Navigation bar: Atlantic's small centred italic masthead with a button either side (B5); the large title below
+   shrinks into it on scroll (Apple Books, B7). Clear at rest, frosted with a hairline once content scrolls under. */
+.nb{position:absolute;left:0;right:0;top:0;z-index:3;display:grid;grid-template-columns:52px 1fr 52px;align-items:center;min-height:calc(48px + var(--it));padding:var(--it) max(4px,var(--ir)) 0 max(4px,var(--il));transition:background-color .2s,box-shadow .2s}
+.nb.sc-on{background:var(--bar-bg);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 .5px 0 var(--hair)}
+.nb .t{grid-column:2;text-align:center;font:italic 500 calc(18*var(--u)) var(--serif);letter-spacing:-.005em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s var(--ease)}
+.nb.sc-on .t,.nb.fix .t{opacity:1;transform:none}
+.nb .t .mk{display:inline-block;width:.6em;height:.95em;margin-right:.26em;vertical-align:-.02em}
+.nb .t.sans{font:600 calc(17*var(--u)) var(--sans);font-style:normal}
+.ic{width:44px;height:44px;display:grid;place-items:center;color:var(--ink);border-radius:22px;justify-self:center;transition:background-color .15s,transform .15s var(--ease)}
+.ic:active{background:var(--fill);transform:scale(.92)}
+.ic svg{display:block}
+.aa{font:500 calc(19*var(--u)) var(--serif)}
+.lt{padding-top:calc(52px + var(--it))}
+.lt h1{margin:6px 0 0;font:italic 500 calc(34*var(--u))/1.08 var(--serif);letter-spacing:-.018em}
+.folio{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin:8px 0 0;font:500 calc(15*var(--u))/1.3 var(--sans);color:var(--ink)}
+.folio .m{font-weight:400;color:var(--sec)}
+.late{margin:12px 0 0;font:italic 400 calc(15*var(--u))/1.4 var(--serif);color:var(--sec)}
+
+/* The Front: one big lead photo with the headline under it (Bloomberg, C3), then colour cards whose colour
+   continues the photo (Ground News collections and Particle, C6 and C7), rounded like Airbnb's photos (C2). */
+.front{padding-top:24px}
+.lead{display:block;width:100%;text-align:left;transition:transform .16s var(--ease)}
+.lead img{aspect-ratio:3/2;border-radius:var(--r-m)}
+.lead .hh{display:block;margin:14px 0 8px;font:500 calc(28*var(--u))/1.14 var(--serif);letter-spacing:-.014em;text-wrap:pretty}
+.lead .pp{display:block;margin:0 0 12px;font:400 calc(17*var(--u))/1.45 var(--serif);color:var(--body);text-wrap:pretty}
+/* Explore today: tonal capsules, Apple's secondary button style */
+.ex{padding-block:32px 8px}
+.ex h3,.endp h3{margin:0 0 12px;font:500 calc(22*var(--u))/1.2 var(--serif)}
+.caps{display:flex;flex-wrap:wrap;gap:8px}
+.caps button{min-height:44px;padding:0 16px;border-radius:999px;background:var(--fill);font:500 calc(15*var(--u)) var(--sans);color:var(--ink);transition:transform .14s var(--ease),background-color .15s}
+.caps button:active{transform:scale(.96);background:var(--fill2)}
+.caps [aria-pressed=true]{background:var(--ink);color:var(--ground)}
+
+/* Sections: a red rule and the section's name (The Economist); the first story leads with a big photo and a heavy
+   headline (AP News, D6), the rest are tight rows with the photo at the right (The Economist, D4). */
+.sec{padding-top:40px;scroll-margin-top:calc(48px + var(--it))}
+.sh{padding-top:10px;border-top:2px solid var(--accent);display:inline-block;margin-bottom:16px}
+.sh h2{margin:0;font:500 calc(26*var(--u))/1.15 var(--serif);letter-spacing:-.012em}
+.s1{display:block;width:100%;text-align:left;padding-bottom:20px;border-bottom:.5px solid var(--hair);transition:opacity .15s}
+.s1 img{aspect-ratio:16/9;border-radius:var(--r-img)}
+.s1 .hh{display:block;margin:12px 0 6px;font:600 calc(22*var(--u))/1.18 var(--serif);letter-spacing:-.01em;text-wrap:pretty}
+.s1 .pp,.row .pp{display:block;margin:0 0 10px;font:400 calc(16*var(--u))/1.42 var(--serif);color:var(--body);text-wrap:pretty}
+.row{display:grid;grid-template-columns:1fr 88px;column-gap:14px;width:100%;text-align:left;padding-block:16px;border-bottom:.5px solid var(--hair);transition:opacity .15s}
+.row.np{grid-template-columns:1fr}
+.row img{grid-column:2;grid-row:1/3;width:88px;height:88px;border-radius:8px}
+.row .hh{display:block;margin:0 0 6px;font:500 calc(18*var(--u))/1.22 var(--serif);text-wrap:pretty}
+.row .pp{font-size:calc(15*var(--u));color:var(--sec);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:0}
+.row .bb{grid-column:1/-1;margin-top:12px}
+.s1:active,.row:active{opacity:.6}
+
+/* The bias bar, kept and cleaned: 6 px, a capsule per tier, 2 px gaps that are the page itself, unrated sources as a
+   hatched tail so the bar's length is the true count; tones chosen per surface so every tier clears 3:1. */
+.bb{display:block}
+.bar{display:flex;gap:2px;height:6px}
+.bar i{display:block;border-radius:3px;transform-origin:left;transition:transform .5s var(--ease-out) var(--d,0ms)}
+.bar .un{background:repeating-linear-gradient(135deg,var(--sec) 0 1.5px,transparent 1.5px 4px)}
+.bl{display:flex;justify-content:space-between;gap:8px;margin-top:8px;font:400 calc(13*var(--u))/1.3 var(--sans);color:var(--sec);font-variant-numeric:tabular-nums}
+.bl b{font-weight:600;color:var(--ink)}
+.grow .bar i{transform:scaleX(0)}.grow.go .bar i{transform:none}
+
+/* End of the paper */
+.endp{padding-block:48px 24px;text-align:center}
+.endp h2{margin:0 0 6px;font:italic 500 calc(28*var(--u))/1.15 var(--serif)}
+.endp>p{margin:0 0 28px;font:400 calc(15*var(--u)) var(--sans);color:var(--sec)}
+.endp .caps{justify-content:center}
+.wk{text-align:left;margin:0 0 32px}.wk div{display:grid;grid-template-columns:84px 1fr;gap:12px;padding:12px 0;border-top:.5px solid var(--hair);font:400 calc(15*var(--u))/1.35 var(--serif)}
+.wk b{font:500 calc(11*var(--u))/1.7 var(--mono);letter-spacing:.08em;color:var(--sec);text-transform:uppercase}
+
+/* Tab bar: Apple's: an icon over a label, the selected tab tinted, frosted over the content (H1 to H3). */
+.tabs{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;padding:0 max(8px,var(--il)) var(--ib) max(8px,var(--ir));background:var(--bar-bg);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 -.5px 0 var(--hair)}
+.tabs button{flex:1;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:500 calc(10.5*var(--u))/1 var(--sans);letter-spacing:.01em;color:var(--sec);transition:transform .15s var(--ease)}
+.tabs button:active{transform:scale(.9)}
+.tabs [aria-current]{color:var(--accent)}
+.tabs svg{display:block}
+
+
+/* The story: pushed from the right like an iOS page, back by the chevron or a swipe from the left edge.
+   Order: section, headline, standfirst, who covered it, then the picture or chart (The Atlantic, E5; The Economist,
+   E3; Espresso, E4), the key figure, Why it matters, and the full story. */
+.story{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;background:var(--ground);transform:translateX(100%);box-shadow:-1px 0 0 var(--hair),-12px 0 32px rgba(0,0,0,.12);transition:transform .42s var(--ease)}
+.story.on{transform:none}
+/* how a story opens, from the motion research (M05): push (default), zoom from the tapped card, cover, fade */
+.story.m-push{transition:transform .45s var(--ease)}.story.m-push.out{transition:transform .38s var(--ease)}
+.view:has(~.story.m-push.on){transform:translateX(-30%)}
+.story.m-zoom{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.18);transition:transform var(--dur-zoom) var(--spring-zoom),clip-path var(--dur-zoom) var(--spring-zoom)}
+.story.m-zoom>*{opacity:0;transition:opacity .2s var(--ease-out) 90ms}.story.m-zoom.on>*{opacity:1}.story.m-zoom.out>*{opacity:0;transition:opacity .15s}
+.story.m-cover{transform:translateY(100%);border-radius:16px 16px 0 0;overflow:hidden;box-shadow:0 -10px 30px rgba(0,0,0,.14);transition:transform .42s var(--ease),border-radius .42s var(--ease)}
+.story.m-cover.on{transform:none;border-radius:0}.story.m-cover.out{transition:transform .32s var(--ease)}
+.view.under:has(~.story.m-cover){transform:scale(.94);border-radius:12px;overflow:hidden}
+.view.under:has(~.story.m-zoom),.view.under:has(~.story.m-fade){transform:none}
+.story.m-fade{transform:translateY(16px);opacity:0;box-shadow:none;transition:opacity .24s var(--ease-out),transform .24s var(--ease-out)}.story.m-fade.on{transform:none;opacity:1}.story.m-fade.out{transition:opacity .16s,transform .16s}
+.story .nb{position:relative;background:var(--ground)}:root[data-theme=dark] .story .nb:not(.sc-on){background:transparent}
+.story .nb.sc-on{background:var(--bar-bg)}
+.sbody{flex:1;overflow-y:auto;overscroll-behavior-y:contain;padding-bottom:calc(32px + var(--ib))}.sbody:focus{outline:0}
+.story .kick{display:block;padding-top:8px}
+.story h1{margin:10px 0 12px;font:500 calc(30*var(--u))/1.12 var(--serif);letter-spacing:-.016em;text-wrap:pretty}
+.lede{margin:0 0 16px;font:400 calc(20*var(--u))/1.42 var(--serif);color:var(--body);text-wrap:pretty}
+.story .bias{display:block;width:100%;padding-block:8px;min-height:44px;border-radius:8px;transition:opacity .15s}.story .bias:active{opacity:.55}
+.fig{margin:20px 0 0}
+.fig img{aspect-ratio:3/2;border-radius:var(--r-img)}
+.cap{margin-top:8px;font:italic 400 calc(13*var(--u))/1.4 var(--serif);color:var(--sec)}
+.cap .cr{display:block;margin-top:2px;font:500 calc(10.5*var(--u))/1.4 var(--mono);font-style:normal;letter-spacing:.04em;text-transform:uppercase}
+.dia{margin:20px 0 0;padding:16px 0 18px;border-top:.5px solid var(--hair);border-bottom:.5px solid var(--hair)}
+.dia .tt{font:500 calc(11*var(--u))/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--c-title);margin-bottom:14px}
+.kf{margin:24px 0 0}.kf b{display:block;font:500 calc(40*var(--u))/1.05 var(--serif);color:var(--accent);letter-spacing:-.02em;overflow-wrap:anywhere}
+.kf span{display:block;margin-top:6px;font:500 calc(11*var(--u))/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--sec)}
+.whyb{margin:24px 0 0;padding-left:14px;border-left:2px solid var(--accent)}
+.whyb b{display:block;margin-bottom:4px;font:500 calc(11*var(--u)) var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-t)}
+.whyb p{margin:0;font:400 calc(17*var(--u))/1.48 var(--serif);color:var(--ink)}
+.btnp{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;margin:28px 0 8px;border-radius:999px;background:var(--ink);color:var(--ground);font:600 calc(17*var(--u)) var(--sans);transition:transform .14s var(--ease),opacity .15s}
+.btnp:active{transform:scale(.97);opacity:.85}.btnp[hidden]{display:none}
+#fb{padding-top:12px}
+#fb .p{margin:0 0 14px;font:400 calc(17*var(--u))/1.55 var(--serif);color:var(--body)}
+.kpb{margin:22px 0 4px;padding:14px 16px;border-radius:14px;background:var(--fill)}
+.kpb b,.deep b{display:block;margin-bottom:6px;font:500 calc(11*var(--u)) var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sec)}
+.kpb ul{margin:0;padding-left:18px}.kpb li{margin:0 0 6px;font:400 calc(16*var(--u))/1.45 var(--sans);color:var(--ink)}.kpb li:last-child{margin-bottom:0}
+.deep{margin:26px 0 8px;padding-top:18px;border-top:.5px solid var(--hair)}
+.deep p{margin:0 0 16px;font:400 calc(16.5*var(--u))/1.5 var(--serif);color:var(--body)}
+.p{margin:0 0 18px;font:400 calc(19*var(--u))/1.6 var(--serif);color:var(--ink)}.p:focus{outline:0}
+.gloss{text-decoration:underline dotted var(--sec);text-underline-offset:3px;cursor:help}.gloss-body{display:none}
+
+/* Charts sit on the page */
+.ch-bar{display:grid;row-gap:13px}.ch-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
+.cl{flex:1 1 auto;min-width:40%;font:500 calc(14*var(--u))/1.3 var(--sans);overflow-wrap:break-word}.ch-h b{flex:0 1 auto;max-width:58%;text-align:right;font:600 calc(15*var(--u))/1.3 var(--sans);font-variant-numeric:tabular-nums;overflow-wrap:break-word}
+.cr>i{display:block;height:10px;border-radius:5px;background:var(--c-track);position:relative;overflow:hidden}
+.cr>i:after{content:"";position:absolute;inset:0 auto 0 0;width:max(var(--m,4px),calc(100% * var(--p)));border-radius:5px;background:var(--c-bar);transform-origin:left;transform:scaleX(.001);transition:transform .7s var(--ease) var(--d)}
+.go .cr>i:after{transform:none}
+.ch-line{display:block;height:auto;overflow:visible}.cp{stroke:var(--c-line)}.cd{fill:var(--c-line)}.cv{fill:var(--c-fg)}.cx{fill:var(--c-sub)}.cb{stroke:var(--c-track)}.cp{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .9s var(--ease)}.go .cp{stroke-dashoffset:0}
+.cd,.cv{opacity:0;transition:opacity .35s ease var(--d)}.go .cd,.go .cv{opacity:1}
+
+/* Sheets: Apple's: grabber, a title with a round close button, drag down to dismiss. */
+.shw{position:absolute;inset:0;z-index:6}
+.scrim{position:absolute;inset:0;background:var(--scrim);opacity:0;transition:opacity .35s var(--ease)}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:calc(100% - 44px - var(--it));display:flex;flex-direction:column;background:var(--raised);color:var(--ink);border-radius:var(--r-l) var(--r-l) 0 0;transform:translateY(100%);transition:transform .42s var(--ease);box-shadow:0 -1px 0 var(--hair)}
+.open .scrim{opacity:1}.open .sheet{transform:none}.shw.out .sheet{transition:transform .28s var(--ease-in)}.shw.out .scrim{transition:opacity .28s}
+.sheet:focus{outline:0}
+.shh{flex:none;position:relative;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:14px 12px 6px;touch-action:none}
+.shh:before{content:"";position:absolute;top:6px;left:50%;width:36px;height:5px;margin-left:-18px;border-radius:3px;background:var(--fill2)}
+.shh h2{grid-column:2;margin:6px 0 0;text-align:center;font:600 calc(17*var(--u))/1.25 var(--sans)}
+.x{grid-column:3;width:30px;height:30px;justify-self:end;margin-top:6px;border-radius:15px;background:var(--fill);display:grid;place-items:center;color:var(--sec);position:relative}
+.x:after{content:"";position:absolute;inset:-7px}
+.sin{overflow-y:auto;overscroll-behavior-y:contain;padding-top:8px;padding-bottom:calc(24px + var(--ib))}
+.sin h3{margin:0 0 8px;font:500 calc(22*var(--u))/1.2 var(--serif)}
+.sin p{margin:0 0 12px;font:400 calc(17*var(--u))/1.48 var(--serif);color:var(--body)}
+.lbl{display:block;margin:24px 0 10px;font:600 calc(13*var(--u))/1.3 var(--sans);color:var(--sec);letter-spacing:.01em}
+.lbl:first-child{margin-top:4px}
+.small{font:400 calc(13*var(--u))/1.45 var(--sans)!important;color:var(--sec)!important;margin-top:16px!important}
+/* Reading settings, after Apple Books' Themes and Settings (G1) with Airbnb-style choice tiles (G3) */
+.tsz{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:50px;border-radius:999px;background:var(--fill)}
+.tsz button{height:50px;display:grid;place-items:center;font:500 1em var(--serif);border-radius:999px;transition:background-color .12s}
+.tsz button:active{background:var(--fill2)}
+.tsz .s{font-size:15px}.tsz .b{font-size:24px}
+.tsz output{font:500 calc(15*var(--u)) var(--sans);color:var(--sec);min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px 12px;border-radius:14px;background:var(--fill);transition:transform .14s var(--ease);box-shadow:inset 0 0 0 1px transparent}
+.tile:active{transform:scale(.96)}
+.tile[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent)}
+.tile .sw{width:54px;height:40px;border-radius:9px;display:grid;place-items:center;font:500 20px var(--serif);box-shadow:0 0 0 .5px rgba(0,0,0,.12)}
+.tile .sw.l{background:#fbfaf7;color:#1c1a18}.tile .sw.d{background:#121110;color:#ece6df}.tile .sw.a{background:linear-gradient(135deg,#fbfaf7 50%,#121110 50%);color:transparent}
+.tile span{font:500 calc(13*var(--u)) var(--sans)}
+.rowt{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:0 16px;border-radius:14px;background:var(--fill);font:400 calc(17*var(--u)) var(--sans)}
+.sw2{position:relative;flex:none;width:51px;height:31px;border-radius:16px;background:var(--fill2);transition:background-color .2s}
+.sw2:after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2);transition:transform .25s var(--ease)}
+.sw2[aria-checked=true]{background:#34c759}.sw2[aria-checked=true]:after{transform:translateX(20px)}
+.cmp{display:grid;gap:8px;margin:12px 0}.cmp div{border-radius:12px;background:var(--fill);padding:12px 14px;font:400 calc(15*var(--u))/1.42 var(--serif)}
+.tg{padding-top:20px}.tg .kick{display:flex;gap:8px;align-items:center;color:var(--sec)}.tg i{width:16px;height:4px;border-radius:2px;background:var(--tc)}
+.tg a{display:flex;justify-content:space-between;align-items:center;min-height:48px;border-bottom:.5px solid var(--hair);font:400 calc(17*var(--u)) var(--serif)}
+.tg a span:last-child{color:var(--sec)}
+/* Contents (Apple Books table of contents) */
+.sin .cmeta{margin:0 0 2px;font:400 calc(14*var(--u))/1.35 var(--sans);color:var(--sec)}
+.sin .csec{margin:0;padding:24px 0 6px;font:600 calc(13*var(--u))/1.2 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--sec)}
+.crow{display:grid;grid-template-columns:calc(24*var(--u)) 1fr;gap:0 12px;align-items:baseline;width:100%;min-height:52px;padding:13px 0;text-align:left}
+.crow+.crow:before{content:"";position:absolute;left:calc(24*var(--u) + 12px);right:0;top:0;border-top:.5px solid var(--hair)}
+.cn{font:500 calc(14*var(--u)) var(--sans);color:var(--sec);font-variant-numeric:tabular-nums}
+.ch{font:500 calc(17*var(--u))/1.3 var(--serif);color:var(--ink);text-wrap:pretty}
+
+:root[data-theme=dark] :is(.lead,.s1,.row,.fig) img{filter:brightness(.9)}
+@media (prefers-color-scheme:dark){:root[data-theme=auto] :is(.lead,.s1,.row,.fig) img{filter:brightness(.9)}}
+@media (prefers-reduced-motion:reduce){
+ .story{transform:none;opacity:0;transition:opacity .2s}.story.on{opacity:1}.story.out{transition:opacity .2s}
+ .view.under{transform:none}
+ .sheet{transform:none;opacity:0;transition:opacity .2s}.open .sheet{opacity:1}
+ .cr>i:after,.grow .bar i{transform:none!important}.cp{stroke-dashoffset:0!important}.cd,.cv{opacity:1!important}
+ .lead:active,.caps button:active,.btnp:active,.tile:active,.tabs button:active{transform:none}}
+/* press: rows tint (UIKit cell) or dim after a 60 ms delay so a scroll never flashes them; cards scale and spring back */
+:is(.lead,.caps button,.btnp,.tile,.pr){touch-action:manipulation;transition:transform var(--dur-press,.34s) var(--spring-press)}
+:is(.lead):active{transition-duration:.1s}
+.s1,.row,.crow,.tg a{touch-action:manipulation;position:relative}
+:root[data-rows=tint] :is(.s1,.row,.crow,.tg a):active{opacity:1;background:color-mix(in oklab,var(--ink) 6%,transparent);box-shadow:0 0 0 20px color-mix(in oklab,var(--ink) 6%,transparent);clip-path:inset(0 -20px);transition:background-color .1s .06s,box-shadow .1s .06s}
+:root[data-rows=dim] :is(.s1,.row,.crow,.tg a):active{opacity:.7;transition:opacity .1s .06s}
+/* first launch (option): masthead and Front rise once, 70 ms apart */
+.enter :is(.lt,.lead,.fr){opacity:0;transform:translateY(12px)}
+.enter.entered :is(.lt,.lead,.fr){opacity:1;transform:none;transition:opacity .42s var(--ease-out) calc(var(--i,0)*70ms),transform .42s var(--ease-out) calc(var(--i,0)*70ms)}
+/* quiet bars (option): the tab bar leaves on scroll down, returns on scroll up */
+.tabs{transition:transform .3s var(--ease)}.tabs.away{transform:translateY(100%)}
+#fb.in .p{animation:fin .2s var(--ease-out)}@keyframes fin{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.story[class*=m-]:not(.drag){transform:none!important;clip-path:none!important;opacity:0;transition:opacity .2s}.story[class*=m-].on{opacity:1}.view.under{transform:none!important}.tabs.away{transform:none}#fb.in .p{animation:none}}
+/* Past, v12.6: a timeline of editions (Day One, Apple Journal) */
+.jl{padding-bottom:24px}
+.je{position:relative;display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;padding:20px max(20px,var(--ir)) 20px max(20px,var(--il));touch-action:manipulation;transition:transform var(--dur-press,.34s) var(--spring-press)}
+.je:active{transform:scale(.985);transition-duration:.1s}
+.je+.je:before{content:"";position:absolute;left:calc(max(20px,var(--il)) + 14px + 40*var(--u));right:0;top:0;border-top:.5px solid var(--hair)}
+.ptd{flex:none;width:calc(40*var(--u));min-width:max-content;display:flex;flex-direction:column;align-items:center;padding-top:2px}
+.ptd small{font:600 calc(12*var(--u)) var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.ptd b{font:400 calc(34*var(--u))/1.05 var(--serif);font-variant-numeric:lining-nums;letter-spacing:-.02em}
+.ptb{flex:1;min-width:0;display:flex;flex-direction:column}
+.jh{display:block;font:500 calc(19*var(--u))/1.24 var(--serif);letter-spacing:-.008em;text-wrap:pretty}
+/* the day in one line: the paper's own standfirst, set as the invitation to open it */
+.ptw{display:block;margin-top:8px;font:400 calc(15*var(--u))/1.42 var(--serif);font-style:italic;color:var(--body);text-wrap:pretty}
+.pts{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:12px}
+.pts img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;background:var(--ph,var(--fill))}
+.js{margin-top:10px;font:400 calc(13*var(--u)) var(--sans);color:var(--sec)}
+:root[data-theme=dark] .pts img{filter:brightness(.9)}
+@media (prefers-color-scheme:dark){:root[data-theme=auto] .pts img{filter:brightness(.9)}}
+/* The feed’s own motion (F-b): stories rise 24 px over about a second as they enter, once */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease-out),transform 1.05s var(--ease-out)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+/* Front, v12.3: after the lead, the Front's other stories match the section leads (photo, headline, summary, bias) */
+.lead{padding-bottom:20px;border-bottom:.5px solid var(--hair)}
+.s1.fr{padding-top:20px}
+/* Opening an old edition from Past is a push too; a copy of the screen being left stays beneath it */
+.gv{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--ground);transition:transform .45s var(--ease)}
+.gv:after{content:"";position:absolute;inset:0;background:var(--dim);opacity:0;pointer-events:none;transition:opacity .45s var(--ease)}
+.gv.gunder{transform:translateX(-30%)}.gv.gunder:after{opacity:1}
+.gv.gtop{z-index:2;box-shadow:-1px 0 0 var(--hair),-12px 0 32px rgba(0,0,0,.12);transition:transform .38s var(--ease)}
+.view.pin{transform:translateX(100%);box-shadow:-1px 0 0 var(--hair),-12px 0 32px rgba(0,0,0,.12)}
+.view{transition:transform .45s var(--ease)}
+/* Past month headers, set on the same margin as the entries */
+.pmh{margin:12px 0 0;padding:0 max(20px,var(--ir)) 4px max(20px,var(--il));font:600 calc(13*var(--u)) var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--sec)}
+.endp:has(.nt:not([hidden]))>p{display:none}
+.ntd:focus{outline:none}
+.nth:focus{outline:none}
+/* paging and pull-to-close: the story is a card while it moves */
+.story{touch-action:pan-y}
+.story.pull{overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+/* a flick between Today and Past slides the new screen in from the side it came from */
+@keyframes fr{from{transform:translateX(48px);opacity:0}}@keyframes fl{from{transform:translateX(-48px);opacity:0}}
+.view.from-r{animation:fr .34s var(--ease)}.view.from-l{animation:fl .34s var(--ease)}
+/* Motion controller: layers in a gesture. --dimo is the dim on the layer beneath, set frame by frame */
+.story:after{content:"";position:absolute;inset:0;background:var(--dim);opacity:0;pointer-events:none}
+.view[style*="--dimo"]:after,.gv[style*="--dimo"]:after,.story[style*="--dimo"]:after{opacity:var(--dimo)!important;transition:none!important}
+.view:after,.gv:after,.story:after{z-index:4}
+.drag{will-change:transform}
+.gtopx{z-index:2;box-shadow:-1px 0 0 var(--hair),-12px 0 32px rgba(0,0,0,.14)}
+.story.pull{overflow:hidden;box-shadow:0 18px 60px rgba(0,0,0,.32)}
+/* launch intro: the masthead sets word by word */
+.iw{display:inline-block}
+/* while a layer moves, its bar stops sampling what is behind it (the blur is the costliest paint on iPhone) */
+.drag .nb.sc-on,.gv .nb.sc-on{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--ground)}
+.story,.view,.gv{contain:layout paint}
+/* a prepared copy of the next screen, laid out but hidden off to the side until a swipe needs it */
+.gv.parked{visibility:hidden;transform:translate3d(110%,0,0);pointer-events:none}
+/* Newsflash on a computer (2026-11-19): a sidebar for Today and Past, the paper laid out in columns, a story read in a centred column. The phone layout is untouched. */
+@media (min-width:1000px) and (hover:hover) and (pointer:fine){
+ #app{max-width:none}
+ .tabs{top:0;bottom:0;right:auto;width:232px;flex-direction:column;justify-content:flex-start;gap:4px;padding:84px 14px 24px;background:var(--ground);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:.5px 0 0 var(--hair)}
+ .tabs::before{content:"Newsflash";position:absolute;top:30px;left:26px;font:italic 600 24px/1 var(--serif);color:var(--ink);letter-spacing:-.01em}
+ .tabs button{flex:none;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:12px;height:46px;padding:0 14px;border-radius:12px}
+ .tabs button svg{width:22px;height:20px}
+ .tabs button span{font-size:15px;letter-spacing:0;font-family:var(--sans,inherit)}
+ .tabs button[aria-current],.tabs button[aria-selected=true],.tabs button.on{background:var(--fill)}
+ .view,.gv,.story{left:232px}
+ .tabs{transform:none!important}
+ .view>.nb .t,.gv>.nb .t{opacity:0}
+ .sc>.g,.sc>section.g,.sc>div.g{max-width:1160px;margin-inline:auto;padding-inline:44px;box-sizing:border-box}
+ .lt h1{font-size:40px}
+ .front{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);column-gap:36px;align-items:start}
+ .front .lead{grid-row:span 3}
+ .front .lead .hh{font-size:34px;line-height:1.12}
+ .front>.ex{grid-column:1/-1}
+ .front .s1{border-bottom:.5px solid var(--hair)}
+ .sec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;row-gap:8px;align-items:start}
+ .sec>.sh{grid-column:1/-1}
+ .sec>.s1{grid-column:span 2;grid-row:span 3}
+ .sec .row{grid-template-columns:1fr 96px}
+ .endp{max-width:760px}
+ .story .sbody{padding-inline:max(44px,calc((100% - 760px)/2))}
+ .story .sbody h1{font-size:38px;line-height:1.12}
+ .story{box-shadow:-1px 0 0 var(--hair)}
+ .jl{max-width:860px}
+}
+
+/* pull to refresh */
+.ptr{position:absolute;left:0;right:0;top:calc(52px + var(--it));height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;opacity:0;pointer-events:none;font:500 calc(12*var(--u)) var(--sans);color:var(--sec)}
+.ptr i{position:relative;width:34px;height:17px;overflow:hidden;border-bottom:2px solid var(--sec)}
+.ptr i:before{content:"";position:absolute;left:4px;top:2px;width:26px;height:26px;border-radius:50%;background:linear-gradient(#F79A5C,#E4553D 60%);transform:translateY(calc(18px*(1 - var(--r,0))))}
+.ptr.go i:before{animation:pt 1s ease-in-out infinite alternate}@keyframes pt{from{transform:none}to{transform:translateY(10px)}}
+.none{margin:28px 0;font:italic 400 calc(18*var(--u))/1.45 var(--serif);color:var(--sec)}
+html,body{overscroll-behavior:none}
+
+</style></head><body>
+<style>
+#li{position:fixed;inset:0;z-index:99;background:linear-gradient(#0E1024,#1A1D3A);overflow:hidden;display:flex;align-items:center;justify-content:center;-webkit-user-select:none;user-select:none}
+#li .dawn{position:absolute;inset:0;background:radial-gradient(90% 50% at 50% 47%,rgba(228,85,61,.42),rgba(228,85,61,0) 70%),linear-gradient(#17131F,#2A1B22 55%,#43211E);opacity:0}
+#li .fl{position:absolute;inset:0;background:radial-gradient(70% 42% at 50% 42%,rgba(255,194,127,.5),rgba(255,194,127,0) 75%);opacity:0}
+#li .in{position:relative;width:min(64vw,290px);margin-top:-6vh}
+#li svg{display:block;width:100%;height:auto;overflow:visible}
+#li .wm{text-align:center;font:italic 500 54px/1 'Spectral',Georgia,serif;letter-spacing:-.015em;color:#F3EADF;margin-top:10px;opacity:0;white-space:nowrap}
+#li .wm span{display:inline-block}
+</style>
+<div id="li" aria-hidden="true"><div class="dawn"></div><div class="fl"></div><div class="in"><svg viewBox="20 12 160 164"><defs><linearGradient id="sl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC27F"/><stop offset="1" stop-color="#E4553D"/></linearGradient></defs><g class="sky"><path transform="translate(0 24)" d="M34 122V112H41V106H49V112H53V100H60V95H66V108H70V90H73V84L76.5 79V73H77.5V79L81 84V90H84V104H88V97H95V110H98V101H100L102 95H107L109 101V108H113V88H116V82H118V76L121 70V56H122V70L125 76V82H127V88H130V107H134V98H142V93H148V109H152V103H159V112H166V122Z" fill="#120E16"/></g><g class="bolt"><path d="M122 18L62 90H95L78 152L142 72H108Z" fill="url(#sl)" stroke="#1D1420" stroke-width="7" paint-order="stroke" stroke-linejoin="round"/></g><rect class="b" x="28" y="160" width="44" height="9" rx="4.5" fill="#6F8FE0"/><rect class="b" x="78" y="160" width="44" height="9" rx="4.5" fill="#B4AAA0"/><rect class="b" x="128" y="160" width="44" height="9" rx="4.5" fill="#E2553F"/></svg><div class="wm"><span>Newsflash</span></div></div></div>
+<script>
+(()=>{const el=document.getElementById('li'),q=(s)=>el.querySelector(s),LI=window.LI={ready(){ok=1;out()}};let ok=0,played=0,gone=0,quick=0;
+try{quick=+sessionStorage.quick||0;sessionStorage.removeItem('quick')}catch(e){}
+const nav=(performance.getEntriesByType('navigation')[0]||{}).type;
+if(quick||nav==='back_forward'||matchMedia('(prefers-reduced-motion: reduce)').matches){LI.ready=()=>{};el.remove();return}
+const E='cubic-bezier(.2,.75,.2,1)',an=[],A=(x,k,o)=>{const a=x.animate(k,Object.assign({fill:'both',easing:E},o));an.push(a);return a};
+A(q('.sky'),[{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:480});
+A(q('.bolt'),[{clipPath:'polygon(-10% -10%,110% -10%,110% -10%,-10% -10%)'},{clipPath:'polygon(-10% -10%,110% -10%,110% 110%,-10% 110%)'}],{duration:260,delay:420,easing:'cubic-bezier(.5,0,.9,.6)'});
+A(q('.fl'),[{opacity:0},{opacity:1,offset:.25},{opacity:0}],{duration:900,delay:620});
+A(q('.dawn'),[{opacity:0},{opacity:1}],{duration:700,delay:560});
+el.querySelectorAll('.b').forEach((b,i)=>{b.style.transformBox='fill-box';b.style.transformOrigin=['right','center','left'][i];
+ A(b,[{transform:'scaleX(0)',opacity:0},{transform:'none',opacity:1}],{duration:480,delay:700+Math.abs(i-1)*90})});
+A(q('.wm'),[{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:560,delay:760});
+const out=()=>{if(gone||!ok||!played)return;gone=1;const w=q('.wm span'),t=document.querySelector('.nb .t'),n=t&&t.lastChild;let f;
+ if(n&&n.nodeType===3){const r=document.createRange();r.selectNodeContents(n);const b=r.getBoundingClientRect(),a=w.getBoundingClientRect();if(b.width){const k=b.width/a.width;w.style.transformOrigin='0 0';
+  f=w.animate([{transform:'none'},{transform:`translate(${b.left-a.left}px,${b.top+b.height/2-a.top-a.height*k/2}px) scale(${k})`}],{duration:420,easing:'cubic-bezier(.32,.72,0,1)',fill:'forwards'})}}
+ q('svg').animate([{opacity:1,transform:'none'},{opacity:0,transform:'translateY(14px) scale(.97)'}],{duration:260,fill:'forwards',easing:'ease-in'});
+ const o=el.animate([{opacity:1},{opacity:0}],{duration:260,delay:300,fill:'forwards',easing:'ease-out'});el.style.pointerEvents='none';o.onfinish=()=>el.remove();setTimeout(()=>el.remove(),900)};
+const end=()=>{if(played)return;played=1;out()};setTimeout(end,1500);setTimeout(()=>{ok=1;end();out()},4000);
+el.addEventListener('pointerdown',()=>{an.forEach(a=>a.finish());end()});
+})();
+</script>
+<div id="app"></div>
+<script>window.__MK="<svg class=\"mk\" viewBox=\"56 12 92 146\" aria-hidden=\"true\"><defs><linearGradient id=\"sm\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFC27F\"/><stop offset=\"1\" stop-color=\"#E4553D\"/><\/linearGradient><\/defs><path d=\"M122 18L62 90H95L78 152L142 72H108Z\" fill=\"url(#sm)\" stroke=\"url(#sm)\" stroke-width=\"6\" stroke-linejoin=\"round\"/><\/svg>";window.__B="08afee790d";window.__E=[{"date": "2026-12-29", "no": 1, "min": 7, "stand": "Cuba cuts ties after the Havana strike, OpenAI misses its own targets, and UnitedHealth crashes a $6 billion buyout.", "note": "This paper is researched and written by Claude, an AI model made by Anthropic, from the sources linked under each story. Anthropic competes with OpenAI, so read that story with this in mind. The OpenAI figures come from other outlets’ accounts of a Financial Times report, which this paper could not open. Rare earth moves are from Monday afternoon, before the close. Oil prices differ slightly between sources because they track different contracts. Nothing here is investment advice.", "items": [{"id": "s1", "sec": "The Front", "sid": "s-front", "h": "Cuba cuts ties after U.S. jets bomb a Havana shipyard", "s": "F-35s struck a naval shipyard in the Port of Havana early Monday that President Trump said was building attack drones. Cuba denied it, reported one person injured and severed diplomatic relations.", "paras": ["U.S. F-35s struck a military facility and naval shipyard in the Port of Havana early Monday, the most significant American military action against Cuba since the <button class=\"gloss\">Bay of Pigs<span class=\"gloss-body\"><span class=\"gloss-kind\">1961<\/span>A CIA-backed landing by Cuban exiles that collapsed within three days and pushed Havana closer to Moscow.<\/span><\/button> invasion in 1961, PBS News reported. Trump said Cuba was building, assembling and testing attack drones there. Defense Secretary Pete Hegseth said the jets destroyed “offensive weapons,” including air and sea drones, and Gen. Dan Caine said no shots were fired at U.S. aircraft or ships.", "Cuba’s president, Miguel Díaz-Canel, called the reasoning “totally slanderous and false.” He said one person was injured and a limited fire was put out. Foreign Minister Bruno Rodríguez announced the end of diplomatic relations and set a deadline for U.S. diplomats to leave. Trump warned that retaliation would meet “a force like they’ve never seen.”", "The evidence is contested. Spencer Faragasso of the Institute for Science and International Security told PBS that one drone in Trump’s photos resembles a modified commercial Chinese model with a range of 37 to 80 miles. In Washington, Senator Mark Warner called a Monday briefing “totally unsatisfying,” CBS News reported, and House Democratic leader Hakeem Jeffries said a <button class=\"gloss\">war powers resolution<span class=\"gloss-body\"><span class=\"gloss-kind\">Law<\/span>Under the 1973 War Powers Act, a president must notify Congress within 48 hours and stop within 60 days without its approval, unless the country is directly threatened.<\/span><\/button> would come next week. The FAA extended its limits on Cuban airspace to 9 a.m. ET today."], "why": "The next move is Havana’s. A Cuban response would test Trump’s threat of a much larger attack, just as Democrats take over Congress on January 3 with a war powers vote ready to go.", "c": {"L": 0, "LL": 3, "C": 0, "LR": 0, "R": 2}, "src": [{"n": "PBS News", "u": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba", "t": "LL"}, {"n": "CBS News", "u": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/", "t": "LL"}, {"n": "Al Jazeera", "u": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks", "t": "LL"}, {"n": "Fox News", "u": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine", "t": "R"}, {"n": "National Review", "u": "https://www.nationalreview.com/article/trump-s-improvisational-cuba-policy", "t": "R"}], "framing": "Fox News cast the strike as a revived Monroe Doctrine and a warning to Russia, China and Iran. The editors of National Review backed the goal but called the stated reasoning “quite plainly pretextual.” The PBS account led with experts who doubt the drones posed an imminent threat.", "front": true, "img": "img/2026-12-29/s1.webp?h=56a0d315", "col": "#313138", "cap": "", "credit": "kuhnmi, CC BY 2.0 / Wikimedia Commons", "kp": ["F-35s hit a Havana shipyard that Trump said was building attack drones.", "Cuba says one person was hurt, denies holding offensive weapons and has cut ties.", "Democrats plan war powers votes, and some Republicans also objected."], "bg": "Washington has pressed Cuba’s government this year with sanctions and a fuel blockade. The White House says the island hosts 18 known signals intelligence sites, three run by China and two by Russia, Fox News reported. Russia, China and Iran all condemned the strike.", "nx": "House Democrats say their war powers resolution comes next week. Senators have also been promised a classified briefing next week.", "fig": {"v": "1961", "l": "The last U.S. action against Cuba on this scale"}}, {"id": "s2", "sec": "The Front", "sid": "s-front", "h": "OpenAI missed its fourth-quarter targets and burned $13.5 billion", "s": "OpenAI fell short of its internal goals and burned $13.5 billion in cash last quarter, the Financial Times reported. Growth has slowed since it reached a $50 billion annual revenue pace.", "paras": ["OpenAI’s fourth quarter fell short of its internal targets and the company burned $13.5 billion in cash, the Financial Times reported, citing unnamed sources. Growth has weakened since annualized revenue reached $50 billion this year. President Greg Brockman reportedly told employees that revenue growth and efficiency now come ahead of adding users.", "Suppliers felt it first. Before Monday’s open CoreWeave was down 5.6%, Nebius 5.1% and Oracle 3.6%, Stocktwits reported. Oracle has a $300 billion multiyear contract with OpenAI, which plans to spend about $600 billion on computing through 2030. In November OpenAI raised money at a $1.25 trillion valuation, below the $1.4 trillion it had sought, SiliconANGLE reported."], "why": "Much of the AI buildout is financed against promises from a few buyers. If the biggest one slows, the first place it shows is the debt and shares of the companies building data centers for it.", "c": {"L": 0, "LL": 0, "C": 1, "LR": 0, "R": 0}, "src": [{"n": "SiliconANGLE", "u": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan", "t": null}, {"n": "Stocktwits via Yahoo Finance", "u": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html", "t": "C"}], "framing": "", "front": true, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": ["Fourth-quarter results fell short of OpenAI’s own targets, the FT reported.", "The company still plans about $600 billion of computing spend through 2030.", "Its listing is now aimed at the first half of 2027."], "bg": "OpenAI filed IPO paperwork in June and had aimed to list in 2026, according to SiliconANGLE. Prospective investors now reportedly question whether its revenue supports the price. The slowdown may not be OpenAI’s alone: Barclays estimates that rival Anthropic’s quarterly growth cooled to about 14% from about 47%.", "nx": "OpenAI is now targeting an IPO in the first half of 2027, which some investors call unrealistic.", "chart": {"type": "bar", "t": "OpenAI valuation, in dollars", "rows": [["Raised at in November", 1.25, "$1.25 trillion"], ["Had targeted", 1.4, "$1.4 trillion"]]}}, {"id": "s3", "sec": "The Front", "sid": "s-front", "h": "UnitedHealth’s $30 bid upends the Surgery Partners buyout", "s": "UnitedHealth offered $28 a share in cash, and up to $2 more, for Surgery Partners. That tops a $25 deal with HealthSpan, and a board committee cleared the company to open talks.", "paras": ["Surgery Partners said Monday that an unsolicited offer from UnitedHealth could reasonably lead to a <button class=\"gloss\">superior proposal<span class=\"gloss-body\"><span class=\"gloss-kind\">Deal term<\/span>Merger agreements usually bar the target from shopping itself. This finding is the exception that lets the board talk to a rival bidder without breaching the deal.<\/span><\/button>, Reuters reported. The bid, received December 22, is worth $28 a share in cash plus as much as $2 in added payments. The $28 alone is about 78% above the October 23 close.", "The finding permits talks but does not declare UnitedHealth the winner, and it does not let Surgery Partners walk away from HealthSpan. The board still backs that deal, worth up to $6 billion including debt. So does Bain Capital, which owns 39%."], "why": "Bain’s 39% stake makes it the vote to watch. A $5 gap at the top end is hard to leave on the table, and HealthSpan now has to raise, match or argue that its deal is likelier to close.", "c": {"L": 0, "LL": 0, "C": 1, "LR": 0, "R": 0}, "src": [{"n": "Reuters via WHTC", "u": "https://whtc.com/2026/12/28/surgery-partners-says-unitedhealth-bid-could-lead-to-superior-offer/", "t": "C"}, {"n": "Quartz", "u": "https://qz.com/surgery-partners-unitedhealth-takeover-bid-talks-122826", "t": null}, {"n": "SEC filing digest", "u": "https://secwatch.observer/daily/2026-12-28", "t": null}], "framing": "", "front": true, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": ["UnitedHealth is offering $28 in cash plus up to $2 a share.", "HealthSpan’s signed deal pays $25 and is worth up to $6 billion with debt.", "Shareholders vote on the HealthSpan deal on January 25."], "bg": "HealthSpan raised its offer in November and expected to close by the end of January 2027. A bidder that arrives after signing is usually called an interloper. Its price has to be high enough to cover the delay and the regulatory risk it brings.", "nx": "The shareholder vote on the HealthSpan deal is set for January 25, 2027.", "chart": {"type": "bar", "t": "Surgery Partners, dollars per share", "rows": [["Close on Oct. 23", 15.75, "$15.75"], ["HealthSpan deal", 25, "$25"], ["UnitedHealth, cash", 28, "$28"], ["UnitedHealth, maximum", 30, "$30"]]}}, {"id": "s4", "sec": "Deals", "sid": "s-deals", "h": "Ares doubles the price to take XPLR Infrastructure private", "s": "An Ares fund will pay $11 a unit in cash for XPLR, NextEra’s listed wind, solar and battery affiliate. That is about twice where the units closed on December 23.", "paras": ["An Ares Infrastructure Equity fund agreed on December 24 to buy the public units of XPLR Infrastructure for $11 each in cash, about 100% above the December 23 close of $5.51. Ares will own about 70% and NextEra about 30%. XPLR owns about 10 gigawatts of contracted wind, solar and storage across 28 states. NextEra keeps running the projects.", "Most of the money goes to the balance sheet. About $1.5 billion of Ares equity, $1.9 billion of new <button class=\"gloss\">Term Loan B<span class=\"gloss-body\"><span class=\"gloss-kind\">Debt<\/span>Bank-arranged debt sold mainly to loan funds and CLOs, with little repayment before maturity and lighter covenants than an ordinary bank loan.<\/span><\/button> and $400 million from selling surplus grid connections to NextEra will retire about $3.3 billion of <button class=\"gloss\">convertible equity portfolio financings<span class=\"gloss-body\"><span class=\"gloss-kind\">Structure<\/span>Investors funded projects in return for stakes the partnership had to buy out later, in cash or units. The looming buyouts squeezed its payouts.<\/span><\/button>. Barclays advised Ares, Evercore advised XPLR’s conflicts committee, Citi the company and Lazard NextEra."], "why": "This is private capital fixing a capital structure that public investors would not. The assets were fine. The investor buyouts coming due were the problem, and Ares is putting up the money to clear them.", "c": {"L": 0, "LL": 0, "C": 0, "LR": 0, "R": 0}, "src": [{"n": "Company release", "u": "https://www.morningstar.com/news/pr-newswire/20261224fl26496/xplr-infrastructure-to-be-acquired-by-ares-for-1100-per-common-unit-in-cash", "t": null}, {"n": "TheStreet", "u": "https://thestreet.com/investing/stocks/nextera-affiliates-investors-just-got-a-holiday-surprise", "t": null}, {"n": "SEC filing digest", "u": "https://secwatch.observer/daily/2026-12-28", "t": null}], "framing": "", "front": false, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": ["Ares pays $11 a unit, against a $5.51 close the day before.", "The money also retires about $3.3 billion of convertible equity financings.", "Ares ends up with about 70% and NextEra about 30%."], "bg": "NextEra created XPLR in 2014 to own stakes in contracted clean energy projects, TheStreet reported. In January 2025 it suspended its distribution to conserve cash for investor buyouts and new projects, and the units fell more than 30% that day.", "nx": "A 45-day go-shop runs into early February. Closing is expected in the second quarter of 2027, after a vote of unaffiliated holders and FERC approval.", "chart": {"type": "bar", "t": "Where the money comes from", "rows": [["New term loan", 1.9, "$1.9 billion"], ["Ares equity", 1.5, "$1.5 billion"], ["Asset sale to NextEra", 0.4, "$0.4 billion"]]}}, {"id": "s5", "sec": "Deals", "sid": "s-deals", "h": "Blackstone will close its IIFL deal despite a tax fight in India", "s": "Blackstone said it will invest in Indian lender IIFL Finance as soon as the competition regulator approves, even as tax officials seek a penalty of about 9,292 crore rupees.", "paras": ["“As soon as we get the CCI approval, not subject to this, we close the transaction,” said Mukesh Mehta, a managing director at Blackstone, according to Business Standard. The tax department is seeking a penalty of about 9,292 crore rupees and says IIFL broke cash limits in its gold loan business between 2018 and 2024. IIFL says officials added up repayments made over 10 days, and that no customer paid more than the legal limit in one day. The Bombay High Court has <button class=\"gloss\">stayed<span class=\"gloss-body\"><span class=\"gloss-kind\">Court<\/span>The penalty proceedings are paused until the company’s first tax appeal is decided, plus four more weeks.<\/span><\/button> the penalty proceedings."], "why": "A buyer that waives an open tax claim is saying it has priced the risk. Whether Blackstone has contractual protection has not been reported, and that is the detail to look for.", "c": {"L": 0, "LL": 0, "C": 0, "LR": 0, "R": 0}, "src": [{"n": "Business Standard", "u": "https://www.business-standard.com/companies/news/blackstone-to-proceed-with-iifl-finance-investment-despite-tax-proceedings-126122801148_1.html", "t": null}], "framing": "", "front": false, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": [], "bg": "", "nx": "", "fig": {"v": "9,292 crore", "l": "Rupees in penalties sought, about 93 billion"}}, {"id": "s6", "sec": "Markets", "sid": "s-markets", "h": "Stocks slip, then steady, as Wall Street looks past Cuba", "s": "The S&amp;P 500 fell 0.16% to 7,418.97 on Monday, well off its lows. Asian markets rose early Tuesday, and the 10-year Treasury yield edged up to around 5.06%.", "paras": ["The S&amp;P 500 closed at 7,418.97, down 0.16%, after falling as much as 0.7% during the day. The Nasdaq lost 0.38% and the Dow 0.11%. Tech led the decline after new limits on AI chip sales to China. Bitcoin fell 1.8% to about $48,650, and gold dropped about 1.1%.", "Bonds were the quieter story. Monday’s $70 billion sale of 5-year notes, at a yield of 4.888%, had a <button class=\"gloss\">bid-to-cover<span class=\"gloss-body\"><span class=\"gloss-kind\">Auctions<\/span>Total bids divided by the amount sold. A falling ratio means the government is finding fewer buyers for each dollar it borrows.<\/span><\/button> of 2.26, the lowest since September, according to Saxo. By early Tuesday in Asia, the Nikkei was up about 0.8%, Korea’s KOSPI 1.1%, S&amp;P 500 futures were flat and the 10-year yield was around 5.06%."], "why": "A strike 90 miles from Florida moved stocks less than a chip bill did. The 10-year above 5% is the number that reprices everything else, from buyouts to mortgages.", "c": {"L": 0, "LL": 0, "C": 1, "LR": 0, "R": 0}, "src": [{"n": "Yahoo Finance", "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html", "t": "C"}, {"n": "Saxo", "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026", "t": null}, {"n": "investingLive", "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/", "t": null}, {"n": "Babypips", "u": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-28", "t": null}], "framing": "", "front": false, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": ["The S&P 500 lost 0.16%, the Nasdaq 0.38% and the Dow 0.11%.", "A $70 billion 5-year note auction drew the weakest demand since September.", "Japan’s Nikkei rose about 0.8% early Tuesday."], "bg": "The Fed raised rates twice in 2026, most recently to a range of 4% to 4.25% in December. Goldman Sachs expects one more increase in January and a first cut in November, investingLive reported, while the bond market is pricing in more than that.", "nx": "A 7-year note auction is due today, and minutes of the Fed’s December meeting come out Wednesday.", "chart": {"type": "line", "t": "Treasury yields on Monday", "rows": [["2-year", 4.854, "4.854%"], ["5-year", 4.888, "4.888%"], ["10-year", 5.04, "5.04%"], ["30-year", 5.437, "5.437%"]]}}, {"id": "s7", "sec": "Markets", "sid": "s-markets", "h": "The U.S. goods trade gap hits a record $162.7 billion", "s": "Imports reached a high of $373.6 billion in November as companies bought AI equipment, while exports fell 3%. The gap topped the record set in March 2025.", "paras": ["The goods deficit widened 8.7% to $162.7 billion in November, Reuters reported from Census Bureau data. The old record, $161.5 billion, came as importers rushed to beat tariffs in March 2025. This time the push came from <button class=\"gloss\">capital goods<span class=\"gloss-body\"><span class=\"gloss-kind\">Data<\/span>Machines and equipment businesses buy to produce other things. Servers and chips for data centers count here.<\/span><\/button>, up 5.2% on the AI buildout. Exports fell 3%. The Atlanta Fed’s <button class=\"gloss\">GDPNow<span class=\"gloss-body\"><span class=\"gloss-kind\">Data<\/span>A running estimate built from incoming data, not an official forecast. It can swing widely until the quarter’s last reports are in.<\/span><\/button> tracker now puts fourth-quarter growth at 0.8%, with trade subtracting 2.38 points."], "why": "The AI boom is flattering investment and hurting trade at once, because so much of the equipment is imported. A 0.8% quarter would be a sharp drop from 4.3%.", "c": {"L": 0, "LL": 0, "C": 1, "LR": 0, "R": 0}, "src": [{"n": "Reuters via Moneywise", "u": "https://moneywise.com/news/economy/us-trade-deficit-record-goods-imports-november-2026", "t": "C"}, {"n": "Saxo", "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026", "t": null}], "framing": "", "front": false, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": [], "bg": "", "nx": "", "chart": {"type": "bar", "t": "U.S. goods trade, November", "rows": [["Imports", 373.6, "$373.6 billion"], ["Exports", 210.9, "$210.9 billion"]]}}, {"id": "s8", "sec": "AI & Tech", "sid": "s-ai-tech", "h": "The ban on Nvidia Blackwell sales to China becomes law Friday", "s": "President Trump said he will not sign the chip export bill but will let it take effect on January 1. It bars sales of Nvidia’s Blackwell chips to China and requires location checks on exported chips.", "paras": ["Trump called the Export Controls Modernization Act “ridiculous” on Sunday and said he would let it become law without his signature, PBS News reported. Days earlier he had indicated he would sign. A bill the president neither signs nor vetoes takes effect after 10 days, not counting Sundays.", "The law bans sales of Nvidia’s <button class=\"gloss\">Blackwell<span class=\"gloss-body\"><span class=\"gloss-kind\">Chips<\/span>Nvidia’s generation of AI processors that followed Hopper. Earlier rules let weaker versions through, which is the gap Congress set out to close.<\/span><\/button> chips to China, requires exported chips to carry location verification or similar safeguards, and presses allies to restrict chipmaking equipment. China’s foreign ministry said it would take “resolute countermeasures.” Trump said Beijing has dropped a pledge to buy American wheat and soybeans because of the bill."], "why": "Export policy used to be something the White House could trade away. Congress has now written part of it into law, so it can no longer be a bargaining chip in the next round with Beijing.", "c": {"L": 0, "LL": 1, "C": 1, "LR": 0, "R": 0}, "src": [{"n": "PBS News", "u": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him", "t": "LL"}, {"n": "Investing.com via Yahoo Finance", "u": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html", "t": "C"}], "framing": "", "front": false, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": ["The law bans Blackwell sales to China and raises penalties for violations.", "Congress passed it without opposition.", "China has promised “resolute countermeasures.”"], "bg": "Congress acted after bipartisan anger over Nvidia technology reaching China. It split the measure from a broader defense bill. It would be the third bill to become law without Trump’s signature across his two terms, after housing and farm aid bills in July.", "nx": "The law takes effect January 1."}, {"id": "s9", "sec": "Industrials & Energy", "sid": "s-industrials-energy", "h": "Rare earth stocks jump on fear of China’s answer to the chip law", "s": "USA Rare Earth rose 11% and Critical Metals 25% in Monday afternoon trading. Traders are betting Beijing could restrict the minerals that go into motors, magnets and missiles.", "paras": ["Shares of Western rare earth companies climbed Monday after Trump said the chip bill would become law. By the afternoon Critical Metals was up 25%, USA Rare Earth and United States Antimony 11% each, and MP Materials 2%, according to 24/7 Wall St.", "The gap between inside and outside China is already wide. USA Rare Earth says <button class=\"gloss\">dysprosium<span class=\"gloss-body\"><span class=\"gloss-kind\">Material<\/span>Added to magnets so they keep their strength when hot. Electric motors, wind turbines and missile guidance all depend on it.<\/span><\/button> oxide costs 14 to 16 times more outside China. It had $1.09 billion in cash and just $3 million of third-quarter revenue, so its price rests on future supply and policy more than on today’s sales."], "why": "For manufacturers this is a supply problem before it is a stock trade. A magnet shortage would hit auto, aerospace and defense production lines, which have few other places to buy.", "c": {"L": 0, "LL": 0, "C": 1, "LR": 0, "R": 0}, "src": [{"n": "24/7 Wall St.", "u": "https://247wallst.com/investing/2026/12/28/critical-metals-soars-25-usa-rare-earth-jumps-11-as-fears-of-china-trade-retaliation-lift-rare-earth-stocks/", "t": null}, {"n": "Investing.com via Yahoo Finance", "u": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html", "t": "C"}], "framing": "", "front": false, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": ["Small miners rose far more than the largest U.S. producer.", "China has threatened to respond once the chip law takes effect.", "Dysprosium outside China costs 14 to 16 times the Chinese price, USA Rare Earth says."], "bg": "All four stocks are still down for the year. Critical Metals has lost 47% and USA Rare Earth 43%, a reminder that Monday’s jump was a reaction to one headline. No Chinese restriction had been announced as of Monday.", "nx": "", "chart": {"type": "bar", "t": "Monday afternoon gains, in percent", "rows": [["Critical Metals", 25, "25%"], ["USA Rare Earth", 11, "11%"], ["U.S. Antimony", 11, "11%"], ["MP Materials", 2, "2%"]]}}, {"id": "s10", "sec": "Industrials & Energy", "sid": "s-industrials-energy", "h": "Natural gas plunges 13.6% to under $3 as the cold fades", "s": "January futures settled at $2.98 per million BTU. Forecasts turned warmer into early January while U.S. output runs near a record.", "paras": ["U.S. gas futures dropped 46.9 cents, or 13.6%, on Monday to settle at $2.98, after touching $2.90, the lowest since November 4, BOE Report said. Forecast <button class=\"gloss\">heating degree days<span class=\"gloss-body\"><span class=\"gloss-kind\">Weather<\/span>A tally of how far temperatures sit below 65 degrees. Traders use it to turn a weather map into expected furnace demand.<\/span><\/button> for the next two weeks fell to 347 from 396. Output in the Lower 48 states has averaged 115.92 billion cubic feet a day in December. Demand, including exports, is expected to slip to 131.5 billion next week from 137.1 billion."], "why": "Cheap gas is a gift to chemical makers and power buyers and a squeeze on producers. Exports are the floor: flows to LNG plants are close to a daily record.", "c": {"L": 0, "LL": 0, "C": 0, "LR": 0, "R": 0}, "src": [{"n": "BOE Report", "u": "https://boereport.com/2026/12/28/us-natgas-futures-sink-to-near-eight-week-low-on-bearish-weather-forecasts/", "t": null}], "framing": "", "front": false, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": [], "bg": "", "nx": "", "fig": {"v": "115.92 bcf", "l": "Average daily output in the Lower 48 this month"}}, {"id": "s11", "sec": "The World", "sid": "s-the-world", "h": "Iran rejects a U.S. offer of direct talks as tankers burn near Hormuz", "s": "Tehran said it will not negotiate until sanctions and a U.S. naval blockade are lifted. Iran claims three tankers hit mines near the strait, which has not been independently confirmed.", "paras": ["Iran’s foreign ministry said Monday it will not enter direct talks that leave sanctions and the U.S. naval blockade off the table. The offer came in a December 5 message from Vice President JD Vance and Treasury Secretary Scott Bessent, Iran International reported. Spokesman Esmaeil Baghaei called the terms an “extraordinarily burdensome precondition.”", "At sea, Iran said three tankers caught fire after striking naval mines on “unauthorised” routes through the <button class=\"gloss\">Strait of Hormuz<span class=\"gloss-body\"><span class=\"gloss-kind\">Chokepoint<\/span>At its narrowest the strait is about 21 miles wide, with shipping lanes just two miles across in each direction.<\/span><\/button>. Britain’s maritime trade agency separately reported two tankers hit by unknown projectiles near Oman, investingLive said. Brent settled at $90.15 on Monday, down 0.7%, after gaining more than 6% last week."], "why": "Oil has stayed near $90 with neither a breakthrough nor a closure, so it is exposed in both directions. The U.S. has less cushion than usual: its emergency reserve is down to about 256 million barrels, a record low.", "c": {"L": 0, "LL": 0, "C": 0, "LR": 0, "R": 0}, "src": [{"n": "Iran International", "u": "https://www.iranintl.com/en/202612285828", "t": null}, {"n": "The New Arab", "u": "https://www.newarab.com/news/us-turns-its-sights-cuba-iran-rejects-terms-talks", "t": null}, {"n": "investingLive", "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/", "t": null}, {"n": "Saxo", "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026", "t": null}], "framing": "", "front": false, "img": null, "col": "#2b2329", "cap": "", "credit": "", "kp": ["Iran turned down direct talks proposed in a December 5 message.", "It wants sanctions and the naval blockade lifted first.", "Britain’s maritime agency reported two tankers hit near Oman."], "bg": "The U.S. blockade of Iranian ports began in April, was suspended in June and resumed in July. A shipping monitor has counted 251 confirmed security incidents in Middle Eastern waters since March 1 and rates the threat in the strait as severe.", "nx": "", "fig": {"v": "$90.15", "l": "Where Brent crude settled on Monday, a barrel"}}], "week": [{"day": "Tue", "lead": "Home prices (Case-Shiller, 9 a.m.) and a 7-year Treasury auction"}, {"day": "Wed", "lead": "Minutes of the Fed’s December meeting, 2 p.m."}, {"day": "Thu", "lead": "New Year’s Eve. Weekly jobless claims"}, {"day": "Fri", "lead": "Markets closed. The chip export law takes effect"}, {"day": "Sun", "lead": "The new Congress is sworn in"}]}];</script>
+<script>
+/* charts.js: the Morning Brief's two chart parts, bar and line, drawn from the app layer's chart data.
+   Chart.html(chart, width) returns markup; Chart.play(root) starts the entrance once the story is on screen.
+   Bars are real text and boxes, so type stays at its true size on any phone and long labels wrap.
+   Lines are SVG drawn at the container's own pixel width, so 1 unit is 1 px and labels never shrink.
+   Value labels are placed so they clear each other, the line, the axis and the edges, or are left out;
+   the full data is always in a visually hidden table for screen readers.
+   Colours come from the --c-* tokens in shell.css. Written 2026-11-04, revised after review the same day. */
+const Chart=(()=>{
+ const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+ const shown=r=>r[2]!=null?String(r[2]):String(r[1]);
+ const num=v=>typeof v==='number'&&isFinite(v);
+ const ok=d=>d&&Array.isArray(d.rows)&&d.rows.length>=2&&d.rows.every(r=>Array.isArray(r)&&num(r[1]))&&(d.type!=='bar'||d.rows.every(r=>r[1]>=0));
+ const table=d=>`<table class="sr"><tbody>${d.rows.map(r=>`<tr><th scope="row">${esc(r[0])}</th><td>${esc(shown(r))}</td></tr>`).join('')}</tbody></table>`;
+ const FACE="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
+ let VAL='600 14px '+FACE,LAB='500 12.5px '+FACE;
+ // labels follow the reader's text size (the app's --u: iOS body over 17 times the in-app dial)
+ const zoom=()=>{try{const r=document.documentElement,fs=parseFloat(getComputedStyle(r).getPropertyValue('--fs'))||1,rem=parseFloat(getComputedStyle(r).fontSize)||17;return Math.min(1.6,Math.max(.85,fs*rem/17))}catch(e){return 1}};
+ let ctx;const measure=(t,font)=>{try{ctx=ctx||document.createElement('canvas').getContext('2d');ctx.font=font;return ctx.measureText(String(t)).width*1.06}catch(e){return String(t).length*8}};
+ const fit=(t,max,font)=>{t=String(t);if(measure(t,font)<=max)return t;while(t.length>1&&measure(t+'…',font)>max)t=t.slice(0,-1);return t.trimEnd()+'…'};
+
+ function bar(d){
+  const vals=d.rows.map(r=>+r[1]),m=Math.max(...vals)||1;
+  return `<div class="ch ch-bar" aria-hidden="true">${d.rows.map((r,i)=>`<div class="cr"><div class="ch-h"><span class="cl">${esc(r[0])}</span><b>${esc(shown(r))}</b></div><i style="--p:${(vals[i]/m).toFixed(4)};--m:${vals[i]>0?'4px':'0px'};--d:${i*60}ms"></i></div>`).join('')}</div>`}
+
+ // does the box b cross the segment from (x1,y1) to (x2,y2)?
+ const segHit=(b,x1,y1,x2,y2)=>{const xa=Math.max(b.l,Math.min(x1,x2)),xb=Math.min(b.r,Math.max(x1,x2));if(xa>xb)return false;
+  const at=x=>x2===x1?y1:y1+(y2-y1)*(x-x1)/(x2-x1),ya=at(xa),yb=at(xb);return Math.max(ya,yb)>=b.t&&Math.min(ya,yb)<=b.b};
+
+ function line(d,W){
+  const z=zoom();VAL=`600 ${(14*z).toFixed(1)}px `+FACE;LAB=`500 ${(12.5*z).toFixed(1)}px `+FACE;
+  W=Math.max(240,Math.round(+W||340));const n=d.rows.length,H=Math.round(164*Math.min(z,1.35)),top=Math.round(30*z),bot=Math.round(28*z),axis=H-bot+4;
+  const lw=d.rows.map(r=>measure(shown(r),VAL)),side=Math.min(56,Math.max(22,Math.ceil(Math.max(lw[0],lw[n-1])/2)+4));
+  const ys=d.rows.map(r=>+r[1]),mn=Math.min(...ys),mx=Math.max(...ys),span=mx-mn||Math.abs(mx)||1,lo=mn-span*.38,hi=mx+span*.14;
+  const X=i=>side+i*(W-2*side)/(n-1),Y=v=>top+(hi-v)/(hi-lo)*(H-top-bot);
+  // value labels: every point up to four; beyond that only the first, last, high and low.
+  // Each label tries above, below, then beside its point (a low point tries below first) and is dropped only if every place collides.
+  const pos=[],boxes=[],key=new Set([0,n-1,ys.indexOf(mx),ys.indexOf(mn)]);
+  const segs=d.rows.slice(1).map((_,i)=>[X(i),Y(ys[i]),X(i+1),Y(ys[i+1])]);
+  const hit=b=>b.l<2||b.r>W-2||b.t<2||b.b>axis-3||boxes.some(o=>b.l<o.r+4&&b.r>o.l-4&&b.t<o.b+2&&b.b>o.t-2)||segs.some(s=>segHit(b,...s));
+  const order=n<=4?d.rows.map((_,i)=>i):[...key];
+  const cand=(x,y,w,low)=>{const up=[[x,'middle',y-10],[x-4,'end',y-10],[x+4,'start',y-10]],dn=[[x,'middle',y+19],[x+4,'start',y+19],[x-4,'end',y+19]],sd=[[x+9,'start',y+5],[x-9,'end',y+5]];
+   return (low?[...dn,...up]:[...up,...dn]).concat(sd).map(([tx,a,by])=>({tx,a,by,l:a==='middle'?tx-w/2:a==='end'?tx-w:tx,t:by-12,b:by+2}))};
+  for(const i of order){const x=X(i),y=Y(ys[i]),low=n>2&&ys[i]===mn&&(i===0||ys[i]<=ys[i-1])&&(i===n-1||ys[i]<=ys[i+1]);
+   for(const k of cand(x,y,lw[i],low)){k.r=k.l+lw[i];if(!hit(k)){pos[i]=k;boxes.push(k);break}}}
+  // x labels: first anchored at its left, last at its right, middle centred where they clear their neighbours;
+  // the end labels are shortened with an ellipsis if they would meet each other
+  const xw=d.rows.map(r=>measure(r[0],LAB)),half=(W-2*side)/2+side-6,xs=new Map();
+  const first=fit(d.rows[0][0],half,LAB),last=fit(d.rows[n-1][0],half,LAB);
+  xs.set(0,{t:first,a:'start',x:Math.max(2,X(0)-Math.min(xw[0],measure(first,LAB))/2)});
+  const lastW=measure(last,LAB),lastL=Math.min(W-2,X(n-1)+lastW/2)-lastW;let edge=xs.get(0).x+measure(first,LAB);
+  for(let i=1;i<n-1;i++){const l=X(i)-xw[i]/2,r=X(i)+xw[i]/2;if(l>edge+12&&r+12<lastL){xs.set(i,{t:String(d.rows[i][0]),a:'middle',x:X(i)});edge=r}}
+  xs.set(n-1,{t:last,a:'end',x:Math.min(W-2,X(n-1)+lastW/2)});
+  const pts=d.rows.map((r,i)=>`${X(i).toFixed(1)},${Y(ys[i]).toFixed(1)}`).join(' ');
+  let s=`<line x1="${side-8}" x2="${W-side+8}" y1="${axis}" y2="${axis}" class="cb" stroke-width="1"/>`;
+  s+=`<polyline class="cp" pathLength="1" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="${pts}"/>`;
+  d.rows.forEach((r,i)=>{const x=X(i),y=Y(ys[i]);
+   s+=`<circle class="cd" style="--d:${200+i*70}ms" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4"/>`;
+   if(pos[i])s+=`<text class="cv" x="${pos[i].tx.toFixed(1)}" y="${pos[i].by.toFixed(1)}" text-anchor="${pos[i].a}" style="--d:${200+i*70}ms;font:${VAL}">${esc(shown(r))}</text>`;
+   const xl=xs.get(i);if(xl)s+=`<text x="${xl.x.toFixed(1)}" y="${H-6}" class="cx" text-anchor="${xl.a}" style="font:${LAB}">${esc(xl.t)}</text>`});
+  return `<svg class="ch ch-line" width="100%" viewBox="0 0 ${W} ${H}" aria-hidden="true">${s}</svg>`}
+
+ function html(d,W){if(!ok(d)||(d.type!=='bar'&&d.type!=='line'))return'';
+  return `<figure class="dia"><figcaption class="tt">${esc(d.t)}</figcaption>${d.type==='bar'?bar(d):line(d,W)}${table(d)}</figure>`}
+ function play(root){const f=root&&root.querySelector('.dia');if(!f)return;requestAnimationFrame(()=>requestAnimationFrame(()=>f.classList.add('go')))}
+ return {html,play}})();
+
+/* Newsflash: today's paper, a story pushed over it, and Past, the archive. */
+const ED=window.__E,KEY='daybreak_v1',$=(s,r=document)=>r.querySelector(s),V=()=>document.querySelector('#app>.view'),$$=(s,r=document)=>[...r.querySelectorAll(s)],app=$('#app');
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}};
+const S=Object.assign({fs:1,like:[],pos:{}},load());delete S.theme;const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const FS=[.88,.94,1,1.06,1.12,1.18,1.25,1.32,1.4];if(!FS.includes(S.fs))S.fs=FS.reduce((a,b)=>Math.abs(b-S.fs)<Math.abs(a-S.fs)?b:a);
+document.documentElement.style.setProperty('--fs',S.fs);
+if(window.__GROUND)document.documentElement.dataset.ground=window.__GROUND;
+const isDark=()=>true; // 2026-11-18: Newsflash is dark always
+const theme=()=>{const t='dark';document.documentElement.dataset.theme=t;let m=$('meta[name=theme-color]');if(!m){m=document.createElement('meta');m.name='theme-color';document.head.append(m)}m.content=isDark()?'#2C2026':getComputedStyle(document.documentElement).getPropertyValue('--ground').trim()||'#fbfaf7'};theme();try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',theme)}catch(e){}
+const RM=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+// a computer (wide screen, mouse or trackpad) switches tabs at once: the swipe slide is for a phone (2026-11-19)
+const DESK=()=>matchMedia('(min-width:1000px) and (hover:hover) and (pointer:fine)').matches;
+const DM=(()=>{try{return JSON.parse(localStorage.getItem('brief_demo'))||{}}catch(e){return{}}})();
+const OPEN=()=>DM.open||'push';document.documentElement.dataset.rows=DM.rows||'tint';if(DM.ground)document.documentElement.dataset.ground=DM.ground;
+document.addEventListener('touchstart',()=>{},{passive:true}); // lets iOS Safari apply :active press states
+const COL={L:'var(--t-L)',LL:'var(--t-LL)',C:'var(--t-C)',LR:'var(--t-LR)',R:'var(--t-R)'},TN={L:'Left',LL:'Lean left',C:'Center',LR:'Lean right',R:'Right'},TO=['L','LL','C','LR','R'];
+const sv=(w,h,d,sw=1.8)=>`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const IC={list:sv(22,22,'<circle cx="4.5" cy="6" r="1.25" fill="currentColor" stroke="none"/><circle cx="4.5" cy="11" r="1.25" fill="currentColor" stroke="none"/><circle cx="4.5" cy="16" r="1.25" fill="currentColor" stroke="none"/><path d="M9 6h10M9 11h10M9 16h10"/>',1.7),back:sv(12,20,'<path d="M10 2L2 10l8 8"/>',2.2),x:sv(12,12,'<path d="M2 2l8 8M10 2l-8 8"/>',2),
+ today:sv(26,24,'<rect x="3" y="3.5" width="20" height="17" rx="3"/><path d="M7 8.5h12M7 12.5h6M7 16h6M15.5 12.5h3.5v3.5h-3.5z"/>',1.7),
+ past:sv(26,24,'<rect x="7" y="2.5" width="14" height="16" rx="2.5"/><path d="M4.5 6v13.5a2 2 0 0 0 2 2H18"/><path d="M10.5 7h7M10.5 10.5h7M10.5 14h4"/>',1.7)};
+let E=ED[0],tab='today',mode='paper',timer=null,opener=null,cur=null,storyFrom=null,dirty=false,pastY=0;
+const day=(d,o)=>new Date(d+'T12:00:00').toLocaleDateString('en-US',o);
+const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const short=n=>n.replace('Industrials & Energy','Industrials');
+const gl=p=>p.replace(/<button\b[^>]*class="gloss"[^>]*>/g,'<span class="gloss" role="button" tabindex="0" aria-haspopup="dialog">').replace(/<\/button>/g,'</span>');
+const img=(it,lazy,extra='')=>it.img?`<img src="${it.img}" alt="" decoding="async"${lazy?' loading="lazy"':' fetchpriority="high"'} class="ld" style="--ph:${it.col}"${extra}>`:'';
+// bias bar: rated tiers, then unrated sources as a hatched tail, so the length is the true count
+const bar=(it,grow)=>{const c=it.c,un=it.src.length-TO.reduce((a,t)=>a+(c[t]||0),0);let n=0;
+ return `<span class="bar" aria-hidden="true">${TO.filter(t=>c[t]).map(t=>`<i style="flex:${c[t]} 1 0;background:${COL[t]};--d:${(n++)*50}ms"></i>`).join('')}${un>0?`<i class="un" style="flex:${un} 1 0;--d:${n*50}ms"></i>`:''}</span>`};
+const split=c=>[['Left',c.L+c.LL],['Center',c.C],['Right',c.LR+c.R]].filter(x=>x[1]).map(x=>x[0]+' '+x[1]).join(' · ')||'Not rated';
+const bl=(it,more,chev)=>`<span class="bl"><span><b>${it.src.length}</b> source${it.src.length===1?'':'s'}${more||''}</span><span>${split(it.c)}${chev?' ›':''}</span></span>`;
+const bb=it=>`<span class="bb">${bar(it)}${bl(it)}</span>`;
+const nm=h=>esc(String(h).replace(/<[^>]+>/g,''));
+const dia=(it,W)=>Chart.html(it.chart,W);
+const secs=e=>{const m=[];e.items.forEach((it,i)=>{const k=it.sid;let g=m.find(x=>x.k===k);if(!g){g={k,name:it.sec,rows:[]};m.push(g)}g.rows.push([it,i])});return m};
+const ALLSEC=[...new Set(ED.flatMap(e=>e.items.map(x=>x.sec)))].filter(x=>x!=='The Front');
+const fade=root=>$$('img.ld',root).forEach(i=>{const f=()=>i.classList.remove('ld');i.complete&&i.naturalWidth?f():(i.addEventListener('load',f,{once:true}),i.addEventListener('error',f,{once:true}))});
+// the navigation bar: transparent at rest, frosted once content scrolls under it; title fades in past the large title
+const navbar=(sc,nb,lt)=>{const f=()=>{const y=sc.scrollTop,th=lt?lt.offsetTop+lt.offsetHeight-nb.offsetHeight:1;nb.classList.toggle('sc-on',y>Math.max(2,th-8))};sc.addEventListener('scroll',f,{passive:true});f()};
+function today(){clearInterval(timer);mode='paper';
+ const e=E,old=tab==='past',G=secs(e),front=G.find(x=>x.k==='s-front')||{rows:[]},rest=G.filter(x=>x!==front);
+ rest.sort((a,b)=>(S.like.includes(b.name)?1:0)-(S.like.includes(a.name)?1:0));
+ const caps=`<div class="caps">${rest.map(x=>`<button data-go="${x.k}">${short(x.name)}</button>`).join('')}<button data-a="note">Editor’s note</button></div>`;
+ const [lead,...cards]=front.rows;
+ const sec=g=>{const [f,...r]=g.rows;return `<section class="sec g" id="${g.k}" aria-labelledby="h-${g.k}"><div class="sh"><h2 id="h-${g.k}">${g.name}</h2></div>
+  <button class="s1" data-s="${f[1]}" aria-label="${nm(f[0].h)}">${img(f[0],1)}<span class="hh">${f[0].h}</span><span class="pp">${f[0].s}</span>${bb(f[0])}</button>
+  ${r.map(([it,i])=>`<button class="row${it.img?'':' np'}" data-s="${i}" aria-label="${nm(it.h)}"><span class="hh">${it.h}</span>${img(it,1)}<span class="pp">${it.s}</span>${bb(it)}</button>`).join('')}</section>`};
+ const nl=nyNow();
+ app.innerHTML=`<div class="view"><header class="nb${old?'':' fix'}">${old?`<button class="ic" data-a="past" aria-label="Back to Past">${IC.back}</button>`:`<button class="ic" data-a="contents" aria-label="Contents">${IC.list}</button>`}<div class="t">${old?esc(day(e.date,{month:'long',day:'numeric'})):window.__MK+'Newsflash'}</div><button class="ic aa" data-a="set" aria-label="Reading settings">Aa</button></header>
+ <main class="sc" id="sc" tabindex="-1">
+  <div class="lt g" id="lt"><h1${old?' style="font-style:normal"':''}>${day(e.date,{weekday:'long',month:'long',day:'numeric'})}</h1><div class="folio tn">${old?'<span>Newsflash</span>':''}<span class="m">No. ${e.no} · ${e.items.length} stories · ${Math.max(1,Math.round(e.min))} min read</span></div>
+  ${!old&&ED[0].date<nl.date&&nl.hour>=7?`<p class="late">Today’s edition is on its way. Here is ${day(ED[0].date,{weekday:'long'})}’s.</p>`:''}</div>
+  <div class="front g" aria-label="The Front">${lead?`<button class="lead" data-s="${lead[1]}" aria-label="${nm(lead[0].h)}">${img(lead[0],0)}<span class="hh">${lead[0].h}</span><span class="pp">${lead[0].s}</span>${bb(lead[0])}</button>`:''}
+  ${cards.map(([it,i])=>`<button class="s1 fr" data-s="${i}" aria-label="${nm(it.h)}">${img(it,1)}<span class="hh">${it.h}</span><span class="pp">${it.s}</span>${bb(it)}</button>`).join('')}
+  <div class="ex"><h3>${old?'In this edition':'Explore today'}</h3>${caps}</div></div>
+  ${rest.map(sec).join('')}
+  <div class="endp g"><h2>That’s the paper.</h2><p>${old?day(e.date,{weekday:'long',month:'long',day:'numeric'}):(ED[0].date<nl.date?'Today’s edition is on its way.':'Tomorrow’s edition arrives by 7:00 AM.')}</p>${(e.week||[]).length?`<div class="wk"><h3>Coming up</h3>${e.week.map(w=>`<div><b>${w.day}</b><span>${w.lead}</span></div>`).join('')}</div>`:''}</div>
+ </main></div>${tabs()}`;
+ const sc=$('#sc');sc.scrollTop=S.pos[e.date]||0;navbar(sc,$('.nb'),$('#lt'));fade(app);sc.focus({preventScroll:true});hideBars(sc);
+
+ reveal(sc);ptr(sc);
+ if(DM.enter==='rise'&&!today.done&&!sc.scrollTop&&!RM()){sc.classList.add('enter');$$('.lt,.lead,.fr',sc).forEach((x,n)=>x.style.setProperty('--i',n));requestAnimationFrame(()=>requestAnimationFrame(()=>sc.classList.add('entered')))}today.done=1;
+ timer=setInterval(()=>{S.pos[e.date]=Math.round(sc.scrollTop);save()},1000);warm()}
+// quiet bars (demo option): the tab bar slides away on scroll down and returns on any scroll up
+// the feed's own motion: each story below the first screen rises 24 px and fades in as it enters, once
+function reveal(sc){if((DM.feed||'rise')!=='rise'||RM()||!('IntersectionObserver' in window))return;const H=sc.clientHeight;
+ const els=$$('.lead,.s1,.row,.sh,.ex,.endp,.je,.pmh',sc).filter(x=>x.getBoundingClientRect().top-sc.getBoundingClientRect().top>H-20);
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const x=en.target;x.classList.add('in');io.unobserve(x);setTimeout(()=>x.classList.remove('rv','in'),1150)}}),{root:sc,rootMargin:'0px 0px -6% 0px',threshold:.06});
+ els.forEach(x=>{x.classList.add('rv');io.observe(x)})}
+let jumping=0,jt=null;const jumpTick=()=>{clearTimeout(jt);jt=setTimeout(()=>{jumping=0},150)};
+function hideBars(sc){if((DM.bars||'hide')!=='hide')return;let last=sc.scrollTop,arm=0;requestAnimationFrame(()=>requestAnimationFrame(()=>{last=sc.scrollTop;arm=1}));const t=$('.tabs');t.addEventListener('focusin',()=>t.classList.remove('away'));
+ sc.addEventListener('scroll',()=>{if(jumping||!arm){last=sc.scrollTop;if(jumping)jumpTick();return}const y=sc.scrollTop,d=y-last,end=sc.scrollHeight-sc.clientHeight>600&&sc.scrollHeight-sc.clientHeight-y<80;if(Math.abs(d)<6&&!end)return;t.classList.toggle('away',d>0&&y>40&&!end);last=y},{passive:true})}
+const keep=()=>{const sc=$('#sc');if(sc&&mode==='paper')S.pos[E.date]=Math.round(sc.scrollTop);save()};
+const tabs=()=>`<nav class="tabs" aria-label="Tabs"><button data-a="today" ${tab==='today'?'aria-current="page"':''}>${IC.today}<span>Today</span></button><button data-a="past" ${tab==='past'?'aria-current="page"':''}>${IC.past}<span>Past</span></button></nav>`;
+// Past: the timeline of editions, grouped by month.
+function past(focusEd){clearInterval(timer);keep();tab='past';mode='archive';E=ED[0];app.innerHTML=pastHTML()+tabs();
+ const sc=$('#sc');sc.scrollTop=pastY;sc.addEventListener('scroll',()=>{pastY=sc.scrollTop},{passive:true});navbar(sc,$('.nb'),$('#lt'));fade(app);hideBars(sc);reveal(sc);const fr=focusEd&&$(`[data-ed="${focusEd}"]`);(fr||sc).focus({preventScroll:true});warm()}
+// Past: a timeline of editions (Day One, Apple Journal). Each day: the weekday over a large day number, the full lead
+// headline, the paper’s own one-line summary of that morning, four of the day’s photos, and the edition’s size.
+// The whole entry is the button’s name, so a screen reader hears the date, headline, summary and size in order.
+function pastHTML(){const L=ED.slice(1);
+ const pic=it=>`<img class="ld" src="${it.img}" alt="" loading="lazy" decoding="async" style="--ph:${it.col}">`;
+ const months=[];L.forEach(e=>{const m=day(e.date,{month:'long',year:'numeric'});let g=months.find(x=>x.m===m);if(!g){g={m,rows:[]};months.push(g)}g.rows.push(e)});
+ const entry=e=>{const[lead]=e.items,ps=e.items.filter(x=>x.img).slice(0,4);
+  return `<button class="je" data-ed="${L.indexOf(e)+1}"><span class="ptd" aria-hidden="true"><small>${day(e.date,{weekday:'short'})}</small><b>${day(e.date,{day:'numeric'})}</b></span>
+  <span class="ptb"><span class="sr">${day(e.date,{weekday:'long',month:'long',day:'numeric'})}. </span><span class="jh">${lead.h}</span><span class="sr">. </span>${e.stand?`<span class="ptw">${e.stand}</span>`:''}${ps.length?`<span class="pts" aria-hidden="true">${ps.map(pic).join('')}</span>`:''}<span class="js tn">${e.items.length} stories · ${Math.max(1,Math.round(e.min))} min read</span></span></button>`};
+ return `<div class="view"><header class="nb"><i></i><div class="t">Past</div><button class="ic aa" data-a="set" aria-label="Reading settings">Aa</button></header><main class="sc" id="sc" tabindex="-1"><div class="lt g" id="lt"><h1 style="font-style:normal">Past</h1></div>
+ <div class="jl">${L.length?'':'<p class="none g">Yesterday’s papers land here. The first one arrives tomorrow.</p>'}${months.map(g=>`<section aria-label="${g.m}"><h2 class="pmh">${g.m.split(' ')[0]}</h2>${g.rows.map(entry).join('')}</section>`).join('')}</div></main></div>`}
+// a copy of the screen being left, kept on screen while the next one moves over or away from it
+function ghost(html,y){const g=document.createElement('div');g.className='gv';g.innerHTML=html;const inner=g.querySelector(':scope>.view');if(inner)inner.replaceWith(...inner.childNodes);$$('[id]',g).forEach(x=>x.removeAttribute('id'));g.inert=true;g.setAttribute('aria-hidden','true');$$('.rv',g).forEach(x=>x.classList.remove('rv','in'));fade(g);const s=$('.sc',g);if(s)requestAnimationFrame(()=>{s.scrollTop=y||0});return g}
+let edN=0;
+// Opening an old edition and going back to Past run through the same two layers and springs as the swipes; a tap is a
+// swipe that was already flicked at 1.2 px/ms.
+function nav(ax,ed){if(settling)settling.finish();if(RM()||DESK())return false;const g=mkScreen(ax,ed);if(!g)return false;g.release(ax<0?-1.2:1.2);return true}
+function openEdition(n){if(!nav(-1,n)){edN=n;E=ED[n];today()}}
+function backToPast(){if(!nav(1))past(edN)}
+function buildStory(i){const it=E.items[i];const w=document.createElement('div');w.className='story m-'+(RM()?'fade':OPEN());w.dataset.i=i;
+ w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-label',it.h);
+ const d=dia(it,Math.min(app.clientWidth||390,560)-40),cr=it.cap||it.credit?`<div class="cap">${it.cap||''}${it.credit?`<span class="cr">${esc(it.credit)}</span>`:''}</div>`:'';
+ w.innerHTML=`<header class="nb"><button class="ic" data-a="closest" aria-label="Back">${IC.back}</button><div class="t sans">${esc(short(it.sec))}</div><button class="ic aa" data-a="set" aria-label="Reading settings">Aa</button></header><div class="sbody g" tabindex="-1">
+ <span class="kick">${esc(it.sec)}</span><h1>${it.h}</h1>${it.paras&&it.paras.length?'':`<p class="lede">${it.s}</p>`}
+ <button class="bias grow" data-a="who" aria-label="Who covered this: ${it.src.length} source${it.src.length===1?'':'s'}, ${split(it.c)}">${bar(it)}${bl(it,it.framing?' · framing differs':'',1)}</button>
+ ${d||(it.img?`<figure class="fig" style="margin-inline:0">${img(it,0)}${cr}</figure>`:'')}
+ ${!d&&it.fig?`<div class="kf"><b>${esc(it.fig.v)}</b><span>${esc(it.fig.l)}</span></div>`:''}
+ ${it.kp&&it.kp.length?`<div class="kpb"><b>Key points</b><ul>${it.kp.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></div>`:''}
+ <div id="fb">${it.paras.map(p=>`<p class="p">${gl(p)}</p>`).join('')}</div>
+ ${it.why?`<div class="whyb"><b>Why it matters</b><p>${it.why}</p></div>`:''}
+ ${it.bg||it.nx?`<div class="deep">${it.bg?`<b>Background</b><p>${esc(it.bg)}</p>`:''}${it.nx?`<b>What’s next</b><p>${esc(it.nx)}</p>`:''}</div>`:''}</div>`;
+ return w}
+function story(i,from){storyFrom=from||document.activeElement;const w=buildStory(i);
+ const v=V();app.append(w);fade(w);const src=from&&from.closest?from.closest('[data-s]'):null;
+ if(w.classList.contains('m-zoom'))zoomFrom(w,src||$(`[data-s="${i}"]`));
+ if(w.classList.contains('m-push')&&!RM()){const W=app.offsetWidth;if(settling)settling.finish();hold(w,v);setX(w,W);w.classList.add('on');if(v)v.inert=true;modalTabs(1);arrive(w);
+  const P=plan(0,1,0,{d:.5});glide(ms=>{const p=P.at(ms);return[[w,tx(W*(1-p))],[v,tx(-.3*W*p),p]]},P.dur,()=>{clean(w);if(v){v.classList.add('under');clean(v)}Chart.play(w);$('.bias',w).classList.add('go')},null);wire(w,i);return}
+ const go=()=>{w.style.transform='';w.style.clipPath='';w.classList.add('on');if(v){v.classList.add('under');v.inert=true;modalTabs(1)}
+  const done=()=>{Chart.play(w);$('.bias',w).classList.add('go')};RM()?done():w.addEventListener('transitionend',function f(e){if(e.target!==w)return;w.removeEventListener('transitionend',f);done()})};
+ requestAnimationFrame(()=>requestAnimationFrame(go));wire(w,i)}
+// a story on screen: its bar, back gestures, paging and focus trap
+function wire(w,i){w.id='st';cur=i;w._nb={};setTimeout(()=>{if(w.id!=='st')return;const o=order(),k=o.indexOf(i);[1,-1].forEach(d=>{const j=o[k+d];if(j!=null&&!w._nb[d])w._nb[d]=buildStory(j)})},350);
+ navbar($('.sbody',w),$('.nb',w),$('h1',w));$('[data-a="closest"]',w).focus({preventScroll:true});
+ w.addEventListener('keydown',e=>{if(e.key!=='Tab'||$('#sh'))return;const f=$$('a,button:not([hidden]),[tabindex="0"]',w).filter(x=>!x.closest('[hidden]')),a=f[0],z=f[f.length-1],c=document.activeElement;if(e.shiftKey&&(c===a||!w.contains(c))){e.preventDefault();z.focus()}else if(!e.shiftKey&&c===z){e.preventDefault();a.focus()}})}
+// zoom: the story starts as the tapped card's rectangle and grows to the screen (FLIP: transform plus a clipped inset)
+function zoomFrom(w,c){if(!c){w.classList.replace('m-zoom','m-fade');return}const a=app.getBoundingClientRect(),r=c.getBoundingClientRect(),s=r.width/a.width,rad=parseFloat(getComputedStyle(c).borderRadius)||12;
+ w.style.transformOrigin='0 0';w.style.transform=`translate(${r.left-a.left}px,${r.top-a.top}px) scale(${s})`;w.style.clipPath=`inset(0 0 ${Math.max(0,a.height-r.height/s)}px 0 round ${rad/s}px)`;w._card=i=>c}
+function closest(down){const w=$('#st');if(!w)return;const v=V();if(settling)settling.finish();
+ if(!down&&w.classList.contains('m-push')&&!RM()&&w.id==='st'){const W=app.offsetWidth;hold(w,v);const P=plan(0,1,0,{d:.42});glide(ms=>{const p=P.at(ms);return[[w,tx(W*p)],[v,tx(-.3*W*(1-p)),1-p]]},P.dur,()=>closeNow(w,v),null);return}
+ w.id='';
+ if(w.classList.contains('m-zoom')&&!w.style.transform){const c=$(`[data-s="${cur}"]`),a=app.getBoundingClientRect(),r=c&&c.getBoundingClientRect();
+  if(r&&r.bottom>a.top&&r.top<a.bottom){w.classList.add('out');w.classList.remove('on');const s=r.width/a.width;w.style.transformOrigin='0 0';w.style.transform=`translate(${r.left-a.left}px,${r.top-a.top}px) scale(${s})`;w.style.clipPath=`inset(0 0 ${Math.max(0,a.height-r.height/s)}px 0 round ${(parseFloat(getComputedStyle(c).borderRadius)||12)/s}px)`}
+  else{w.classList.replace('m-zoom','m-fade');w.classList.add('out');w.classList.remove('on')}}
+ else if(down){w.style.transition='transform .34s var(--ease),border-radius .34s var(--ease)';w.style.transform=`translateY(${w.offsetHeight}px) scale(.92)`}
+ else{w.style.transform='';w.classList.add('out');w.classList.remove('on')}
+ if(v){v.style.transition='';v.style.transform='';v.classList.remove('under');v.inert=false;modalTabs(0)}
+ const rm=()=>w.remove();RM()?setTimeout(rm,220):w.addEventListener('transitionend',e=>{if(e.target===w)rm()});setTimeout(rm,600);
+ if(dirty&&mode==='paper'){dirty=false;keep();today();const b=$(`[data-s="${cur}"]`);if(b)b.focus({preventScroll:true});return}
+ if(storyFrom&&document.contains(storyFrom))storyFrom.focus({preventScroll:true})}
+// gesture guards: a touch that starts in something that scrolls sideways, or while a page is still gliding from a
+// scroll, is left alone, so reading up and down never turns a page
+const hscroll=el=>{for(;el&&el!==app;el=el.parentElement){const c=getComputedStyle(el);if(/(auto|scroll)/.test(c.overflowX)&&el.scrollWidth>el.clientWidth+2)return true}return false};
+const lastScroll=new WeakMap();document.addEventListener('scroll',e=>{if(e.target&&e.target.nodeType===1)lastScroll.set(e.target,performance.now())},{capture:true,passive:true});
+const moving=(el,ms=150)=>!!el&&performance.now()-(lastScroll.get(el)||0)<ms;
+// ---------- Motion: every swipe and tap transition runs through one controller with one set of physics ----------
+// Apple's rules (WWDC18 "Designing Fluid Interfaces"; WWDC23 "Animate with springs"):
+// · the layer under the finger tracks it 1:1, drawn once per frame;
+// · on release the motion continues at the finger's speed (velocity hand-off) and only slows from there: a release
+//   never speeds up past the hand, so the spring's response is softened when the finger was slower than the spring;
+// · where a flick was headed is projected with UIScrollView's deceleration (.998/ms: x + 499·v);
+// · past an end the layer rubber-bands (c = .55); X and Y run as separate springs;
+// · anything in motion can be caught by the next touch and carried on from where it is on screen.
+// The spring is solved once on release and played by the compositor (Web Animations, sampled every 1/60 s), so work on
+// the main thread, such as a picture decoding, cannot make it stutter.
+const proj=(x,v)=>x+499*v;
+const rb=(d,dim,c=.55)=>{const a=Math.abs(d);return Math.sign(d)*a*dim*c/(dim+c*a)};
+const sAt=(x0,v0,w,z,t)=>{if(z>=1)return(x0+(v0+w*x0)*t)*Math.exp(-w*t);const wd=w*Math.sqrt(1-z*z);return Math.exp(-z*w*t)*(x0*Math.cos(wd*t)+(v0+z*w*x0)/wd*Math.sin(wd*t))};
+// a planned spring from → to with release velocity v (px/ms); at(ms) gives the position, dur the settle time
+function plan(from,to,v,{d=.42,b=0}={}){const x0=from-to,v0=v*1000,z=Math.max(.05,1-b);let w=2*Math.PI/(RM()?Math.min(d,.24):d);
+ if(x0&&v0*x0<0)w=Math.min(w,Math.max(2*Math.PI/.52,2*Math.abs(v0)/Math.abs(x0)));
+ let t=0,p=x0;for(;t<1.6;t+=1/120){const x=sAt(x0,v0,w,z,t);if(t>.05&&Math.abs(x)<.3&&Math.abs(x-p)<.05)break;p=x}
+ return{to,dur:Math.max(16,t*1000),at:ms=>ms>=t*1000?to:to+sAt(x0,v0,w,z,ms/1000)}}
+let settling=null,flungAt=0;
+const modalTabs=on=>{const t=$('.tabs');if(t){t.inert=!!on;if(!on)t.classList.remove('away')}};
+// a spring as a CSS easing (linear() sampled at 60 Hz) for choreographed, untouched motion; ease-out where linear() is missing
+const EZ={};function sEase(d=.6,b=0){const k=d+'/'+b;if(EZ[k])return EZ[k];const w=2*Math.PI/d,z=Math.max(.05,1-b),v=[];let t=0;
+ for(;t<2;t+=1/60){let x;if(z>=1)x=(-1-w*t)*Math.exp(-w*t);else{const wd=w*Math.sqrt(1-z*z);x=Math.exp(-z*w*t)*(-Math.cos(wd*t)-z*w/wd*Math.sin(wd*t))}v.push((1+x).toFixed(4));if(t>.1&&Math.abs(x)<.002)break}
+ const ok=window.CSS&&CSS.supports('transition-timing-function','linear(0, 1)');return EZ[k]={easing:ok?`linear(${v.join(',')},1)`:'cubic-bezier(.2,.8,.2,1)',duration:Math.round(t*1000)}}
+function play(list){const A=app.getBoundingClientRect(),out=[];list.forEach(([el,kf,delay,d,b])=>{if(!el)return;const r=el.getBoundingClientRect();if(r.top>A.bottom||r.bottom<A.top)return;const e=sEase(d,b);out.push(el.animate(kf,{duration:e.duration,easing:e.easing,delay,fill:'backwards'}))});return out}
+const rise=(y,blur)=>[{opacity:0,transform:`translateY(${y}px)`,...(blur?{filter:`blur(${blur}px)`}:{})},{opacity:1,transform:'none',...(blur?{filter:'blur(0px)'}:{})}];
+// a story's page arrives in reading order as it slides in: kicker, headline, summary, bias bar, then the picture or chart
+function arrive(w){if(RM())return;const b=$('.sbody',w);if(!b)return;play([...b.children].slice(0,7).map((el,k)=>[el,rise(k<2?22:16),110+k*55,.62]))}
+// Launch: the masthead sets word by word, the date line follows, the lead picture opens from a rounded window as it settles,
+// then the lead's words and the stories on the first screen rise in order, and the bars come in last. About 1.3 s; any touch
+// or key finishes it at once. Reduced Motion: a 250 ms fade.
+function intro(){const v=V();if(!v)return;if(RM()){v.animate([{opacity:0},{opacity:1}],{duration:250});return}
+ const h1=$('#lt h1',v),L=[];if(h1&&!h1.querySelector('.iw')){h1.innerHTML=h1.textContent.split(' ').map(x=>`<span class="iw">${x}</span>`).join(' ')}
+ $$('.iw',v).forEach((x,k)=>L.push([x,rise(14,6),60+k*95,.75]));
+ L.push([$('.folio',v),rise(8),380,.6],[$('.late',v),rise(8),430,.6]);
+ const lead=$('.lead',v),li=lead&&$('img',lead);
+ if(li)L.push([li,[{opacity:0,transform:'scale(1.1)',clipPath:'inset(7% 7% 7% 7% round 30px)'},{opacity:1,transform:'scale(1)',clipPath:'inset(0% 0% 0% 0% round 0px)'}],400,1,.04]);
+ if(lead)[...lead.children].filter(c=>c!==li).forEach((c,k)=>L.push([c,rise(18),620+k*70,.62]));
+ $$('.s1.fr,.ex,.sec',v).forEach((c,k)=>L.push([c,rise(26),820+k*90,.7]));
+ $$('.nb .ic',v).forEach(x=>L.push([x,[{opacity:0},{opacity:1}],300,.5]));
+ L.push([$('.tabs'),[{transform:'translateY(110%)'},{transform:'none'}],700,.55]);
+ const an=play(L),stop=()=>an.forEach(a=>{try{a.finish()}catch(e){}});['pointerdown','touchstart','keydown','wheel'].forEach(t=>addEventListener(t,stop,{once:true,capture:true,passive:true}))}
+const setX=(el,x)=>{if(el)el.style.transform=`translate3d(${x}px,0,0)`};
+const dimTo=(el,q)=>{if(el)el.style.setProperty('--dimo',Math.max(0,Math.min(1,q)).toFixed(3))};
+const tx=x=>`translate3d(${x}px,0,0)`,cl=q=>Math.max(0,Math.min(1,q));
+// a frame is a list of [element, transform, dim (0–1 or null), extra styles]
+function apply(F){F.forEach(([el,tr,dm,ex])=>{if(!el)return;el.style.transform=tr;if(dm!=null)el.style.setProperty('--dimo',cl(dm).toFixed(3));if(ex)Object.assign(el.style,ex)})}
+function hold(...els){els.forEach(el=>{if(el){el.style.transition='none';el.classList.add('drag')}})}
+function clean(...els){els.forEach(el=>{if(!el)return;el.getAnimations().forEach(a=>a.cancel());el.style.transition='none';el.style.transform='';el.style.removeProperty('--dimo');el.style.borderRadius='';el.style.clipPath='';el.style.opacity='';el.style.transformOrigin='';el.classList.remove('pull','drag');el.getBoundingClientRect();el.style.transition=''})}
+// play frameAt(ms) for dur ms on the compositor; the next touch can stop it where it is (and get the time) or finish it
+function glide(frameAt,dur,end,g,at){if(settling)settling.finish();
+ if(RM()||dur<20){apply(frameAt(dur));settling=null;end();return}
+ const n=Math.max(2,Math.ceil(dur/16.67)+1),F=[];for(let i=0;i<n;i++)F.push(frameAt(i*dur/(n-1)));
+ const an=[],o={duration:dur,easing:'linear',fill:'forwards'};
+ F[0].forEach(([el,,dm,ex],k)=>{if(!el)return;el.style.removeProperty('--dimo');
+  an.push(el.animate(F.map(f=>Object.assign({transform:f[k][1]},f[k][3]||{})),o));
+  if(dm!=null)an.push(el.animate(F.map(f=>({opacity:cl(f[k][2])})),{...o,pseudoElement:'::after'}))});
+ // every layer starts on the frame the finger lifted, together, so no frame is lost at the hand-off
+ const t0=document.timeline.currentTime??performance.now();an.forEach(a=>{a.startTime=t0});let over=false;
+ const halt=t=>{over=true;apply(frameAt(t));an.forEach(a=>a.cancel());if(settling===me)settling=null};
+ const me={g,at,stop(){if(over)return 0;const t=Math.min(dur,performance.now()-t0);halt(t);return t},finish(){if(over)return;halt(dur);end()}};
+ settling=me;Promise.all(an.map(a=>a.finished)).then(()=>{if(!over){halt(dur);end()}},()=>{})}
+// least-squares velocity over the last 80 ms of the finger (px/ms), steadier than two samples
+const velo=pts=>{const z=pts[pts.length-1];if(!z||performance.now()-z[0]>90)return[0,0];const P=pts.filter(p=>z[0]-p[0]<=80);if(P.length<2)return[0,0];
+ const n=P.length,mt=P.reduce((s,p)=>s+p[0],0)/n,f=i=>{const m=P.reduce((s,p)=>s+p[i],0)/n;let a=0,b=0;P.forEach(p=>{a+=(p[0]-mt)*(p[i]-m);b+=(p[0]-mt)**2});return b?a/b:0};return[f(1),f(2)]};
+// the story is closed with no animation of its own: the gesture already moved it
+function closeNow(w,v){w.id='';w.remove();if(v){v.classList.remove('under');v.inert=false;modalTabs(0);clean(v)}
+ if(dirty&&mode==='paper'){dirty=false;keep();today();const b=$(`[data-s="${cur}"]`,V());if(b)b.focus({preventScroll:true});return}
+ if(storyFrom&&document.contains(storyFrom))storyFrom.focus({preventScroll:true})}
+// a layer gesture: frame(x) for any x, release(v) plans the spring and glides; catchable mid-flight
+function layer(frame,{min,max,commit,done,undo,dOk=.42,dNo=.36}){const g={x:0,frame,render(x){g.x=Math.max(min,Math.min(max,x));apply(frame(g.x))},
+ release(v){const to=commit(g.x,v);const P=plan(g.x,to,v,{d:to===0?dNo:dOk});const at=ms=>Math.max(min,Math.min(max,P.at(ms)));glide(ms=>frame(at(ms)),P.dur,()=>{g.x=to;to===0?undo():done(to)},g,at)}};
+ return g}
+// Paging between stories (Apple News): the next story pushes in over this one; the one before is revealed beneath it.
+function order(){const v=V(),o=v?[...new Set($$('[data-s]',v).map(x=>+x.dataset.s))]:[];return o.length?o:E.items.map((_,k)=>k)}
+function mkPage(w,dir){const W=app.offsetWidth,o=order(),k=o.indexOf(cur)+dir;let nb=null;hold(w);
+ if(k>=0&&k<o.length){nb=(w._nb&&w._nb[dir])||buildStory(o[k]);if(w._nb)delete w._nb[dir];hold(nb);if(dir>0)app.append(nb);else app.insertBefore(nb,w);fade(nb);Chart.play(nb);const bi=$('.bias',nb);if(bi)bi.classList.add('go')}
+ if(!nb){const g={x:0,render(x){g.x=x;setX(w,rb(x,W))},release(v){const s=rb(g.x,W),P=plan(s,0,v*.3,{d:.4});glide(ms=>[[w,tx(P.at(ms))]],P.dur,()=>clean(w),null)}};return g}
+ return layer(x=>dir>0?[[nb,tx(W+x)],[w,tx(.3*x),-x/W]]:[[w,tx(x)],[nb,tx(-.3*(W-x)),1-x/W]],
+  {min:dir>0?-W:0,max:dir>0?0:W,commit:(x,v)=>dir>0?(proj(x,v)<-W/2?-W:0):(proj(x,v)>W/2?W:0),
+   undo:()=>{nb.remove();clean(w)},
+   done:()=>{w.id='';w.remove();nb.classList.add('on');clean(nb);const i=+nb.dataset.i,r=V()&&$(`[data-s="${i}"]`,V());if(r){storyFrom=r;jumping=1;jumpTick();r.scrollIntoView({block:'center'})}wire(nb,i)}})}
+function page(dir){const w=$('#st');if(!w||$('#sh')||!w.classList.contains('on'))return;if(settling)settling.finish();const g=mkPage(w,dir);if(g.frame)g.release(-dir*.9)}
+// Closing a story by dragging it from its left edge: it follows the finger and the paper slides back in beneath it.
+function mkBack(w){const W=app.offsetWidth,v=V();hold(w,v);
+ return layer(x=>[[w,tx(x)],[v,tx(-.3*W*(1-x/W)),1-x/W]],{min:0,max:W,commit:(x,vx)=>proj(x,vx)>W/2&&vx>=-.05?W:0,done:()=>closeNow(w,v),undo:()=>clean(w,v)})}
+// Pulling a story down from its top (Photos, App Store): it shrinks and rounds as it follows the finger, the paper settles
+// beneath it, and on release it carries the finger's motion into its own row on the paper; short of that it springs back.
+function mkPull(w){const W=app.offsetWidth,H=app.offsetHeight,v=V(),i=cur,sc=v&&$('.sc',v),row=v&&$(`[data-s="${i}"]`,v);
+ if(row&&sc){const A=app.getBoundingClientRect(),r=row.getBoundingClientRect();if(r.top<A.top+70||r.bottom>A.bottom-90){jumping=1;jumpTick();sc.scrollTop+=r.top-A.top-Math.max(80,(H-r.height)/2)}}
+ hold(w,v);w.classList.add('pull');w.style.transformOrigin='0 0';
+ const pose=(x,y)=>{y=Math.max(0,y);const p=1-Math.pow(1-Math.min(1,y/180),2),s=1-.18*Math.min(1,y/520);return{tx:x*.45+W*(1-s)/2,ty:y+H*(1-s)*.12,s,r:Math.min(38,14+y/6),p}};
+ const fr=(q,ch,op)=>[[w,`translate3d(${q.tx}px,${q.ty}px,0) scale(${q.s})`,null,{borderRadius:ch==null?`${q.r/q.s}px`:'0px',clipPath:ch==null?'none':`inset(0 0 ${Math.max(0,H-ch)}px 0 round ${q.r/q.s}px)`,opacity:String(op==null?1:op)}],[v,tx(-.3*W*(1-q.p)),1-q.p]];
+ const g={x:0,y:0,st:null,render(x,y){g.x=x;g.y=Math.max(0,y);const q=pose(x,g.y);g.st=q;apply(fr(q))},
+  release(vx,vy,cancel){const{x,y}=g,q=g.st||pose(0,0);
+   if(cancel||!(proj(y,vy)>H*.3&&vy>-.05)){const PX=plan(x,0,vx,{d:.38}),PY=plan(y,0,vy,{d:.38}),D=Math.max(PX.dur,PY.dur);glide(ms=>fr(pose(PX.at(ms),PY.at(ms))),D,()=>clean(w,v),null);return}
+   const A=app.getBoundingClientRect(),rw=v&&$(`[data-s="${i}"]`,v),rr=rw&&rw.getBoundingClientRect(),on=rr&&rr.bottom>A.top+20&&rr.top<A.bottom-20;
+   const T=on?{tx:rr.left-A.left,ty:rr.top-A.top,s:rr.width/W,h:rr.height,r:12}:{tx:W*.2,ty:H*.4,s:.6,h:H*.25,r:24};
+   // separate springs: position X and Y carry the finger's velocity; size, clip and fade follow on their own spring
+   const PX=plan(q.tx,T.tx,vx*.45,{d:.5}),PY=plan(q.ty,T.ty,vy,{d:.5}),PU=plan(0,1,0,{d:.46,b:.04}),D=Math.max(PX.dur,PY.dur,PU.dur),L=(a,b,u)=>a+(b-a)*u;
+   glide(ms=>{const u=Math.max(0,Math.min(1.03,PU.at(ms))),s=L(q.s,T.s,u),ch=L(H,T.h/T.s,u);return fr({tx:PX.at(ms),ty:PY.at(ms),s,r:L(q.r,T.r,u),p:L(q.p,1,Math.min(1,u))},ch,1-Math.max(0,Math.min(1,(u-.45)/.5)))},D,()=>closeNow(w,v),null)}};
+ return g}
+// Flicking between screens: Today to Past (Past pushes in from the right), Past to Today and an old edition back to
+// Past (the screen slides away to the right, the one beneath comes back). The real screen is drawn at once; a copy of
+// the one being left stays on screen until the gesture settles, and the original comes back if it is cancelled.
+// The screen being revealed is a copy prepared while the app is idle (inserting it costs under 2 ms; drawing Past in
+// full costs about 23), and the real screen is drawn after the motion ends, out of sight, from identical content.
+const warmG={};let todayCopy=null;
+// a copy is parked in the page, hidden and off to the side, so its layout is done before any finger needs it
+const park=(g,y)=>{g.classList.add('parked');app.append(g);setY(g,y);return g};
+function warm(){clearTimeout(warm.t);warm.t=setTimeout(()=>{if(settling||$('#st'))return;$$('.gv.parked').forEach(x=>x.remove());
+ if((tab==='today'&&mode==='paper'&&E===ED[0])||(tab==='past'&&mode==='paper')){const sc=$('#sc');if(tab==='today')todayCopy={html:V().innerHTML,y:sc?sc.scrollTop:0};warmG.past=park(ghost(pastHTML(),pastY),pastY);warmG.today=null}
+ else if(tab==='past'&&mode==='archive'&&todayCopy){warmG.today=park(ghost(todayCopy.html,todayCopy.y),todayCopy.y);warmG.past=null}},400)}
+function copyOf(k){let g=warmG[k];warmG[k]=null;if(g&&g.isConnected){g.classList.remove('parked');return g}
+ g=k==='past'?ghost(pastHTML(),pastY):todayCopy?ghost(todayCopy.html,todayCopy.y):null;if(g){app.append(g);setY(g,k==='past'?pastY:todayCopy.y)}return g}
+const setY=(g,y)=>{const s=$('.sc',g);if(s)s.scrollTop=y||0};
+function mkScreen(ax,ed){const W=app.offsetWidth,sc=$('#sc'),y=sc?sc.scrollTop:0;let over,under,fwd,done,undo;
+ if(ed!=null&&tab==='past'&&mode==='archive'){const html=V().innerHTML;edN=ed;E=ED[ed];today();over=V();under=ghost(html,y);app.insertBefore(under,over);fwd=1;done=()=>{under.remove();clean(over)};undo=()=>{under.remove();past(ed)}}
+ else if(tab==='today'&&mode==='paper'&&E===ED[0]&&ax<0){keep();if(todayCopy)todayCopy.y=y;over=copyOf('past');if(!over)return null;under=V();fwd=1;done=()=>past();undo=()=>{over.remove();clean(under)}}
+ else if(tab==='past'&&mode==='archive'&&ax>0){under=copyOf('today');if(!under)return null;over=V();fwd=0;done=()=>{tab='today';E=ED[0];today()};undo=()=>{under.remove();clean(over)}}
+ else if(tab==='past'&&mode==='paper'&&ax>0){const n=edN;keep();under=copyOf('past');over=V();fwd=0;done=()=>past(n);undo=()=>{under.remove();clean(over)}}
+ else return null;
+ hold(over,under);over.classList.add('gtopx');
+ const g=layer(x=>fwd?[[over,tx(W+x)],[under,tx(.3*x),-x/W]]:[[over,tx(x)],[under,tx(-.3*(W-x)),1-x/W]],
+  {min:fwd?-W:0,max:fwd?0:W,commit:(x,v)=>fwd?(proj(x,v)<-W/2?-W:0):(proj(x,v)>W/2?W:0),
+   done:()=>{over.classList.remove('gtopx');done()},undo:()=>{over.classList.remove('gtopx');undo()}});
+ g.render(0);return g}
+// Taps use the same layers: a tap is a swipe already moving at 0.9 px/ms.
+function nav(ax,ed){if(settling)settling.finish();if(RM()||DESK())return false;const g=mkScreen(ax,ed);if(!g)return false;g.release(ax<0?-.9:.9);return true}
+// The one controller. Sideways means at least 12 px and 1.6 times more sideways than up or down; anything more vertical
+// is reading and is left to the page. A swipe never starts in something that scrolls sideways or while a scroll is still
+// gliding, and a story pulls down only after it has rested at the top. Move and end are listened for on the touched
+// element itself: a flick between screens redraws the screen under the finger, and a removed element still receives
+// its own touch events but no longer passes them up. iOS delivers one move per display frame, so each is drawn at once.
+(()=>{let G=null;
+ const move=e=>{if(!G)return;const t=e.touches[0],ax=t.clientX-G.x0,ay=t.clientY-G.y0;
+  if(!G.m){if(G.top&&ay>0&&ay>=Math.abs(ax))e.preventDefault();
+   if(G.top&&ay>=10&&ay>=1.5*Math.abs(ax))G.m=mkPull(G.w);
+   else if(Math.abs(ax)>=12&&Math.abs(ax)>=1.6*Math.abs(ay)){if(G.w&&G.edge&&ax>0)G.m=mkBack(G.w);else if(G.glide||G.hs){off();return}else G.m=G.w?mkPage(G.w,ax<0?1:-1):mkScreen(ax);if(!G.m){off();return}}
+   else if(!(G.top&&ay>0)&&Math.abs(ay)>8&&Math.abs(ay)*1.6>Math.abs(ax)){off();return}
+   if(!G.m)return;
+   // start from where the gesture was recognised, so the layer never leaps the slop distance
+   if(G.m.st!==undefined)G.oy=ay;else G.ox=ax}
+  if(G.m.st!==undefined)e.preventDefault();
+  const now=performance.now();G.pts.push([now,ax,ay]);while(G.pts.length>2&&now-G.pts[0][0]>140)G.pts.shift();G.ax=ax-(G.ox||0);G.ay=ay-(G.oy||0);G.m.render(G.ax+(G.bx||0),G.ay)};
+ const end=()=>{if(!G)return;const g=G;off();if(!g.m)return;const[vx,vy]=velo(g.pts);if(Math.abs(vx)>.25||Math.abs(vy)>.25)flungAt=performance.now();g.m.release(vx,vy)};
+ const cancel=()=>{if(!G)return;const g=G;off();if(g.m)g.m.release(0,0,true)};
+ function off(){if(G&&G.tg){G.tg.removeEventListener('touchmove',move);G.tg.removeEventListener('touchend',end);G.tg.removeEventListener('touchcancel',cancel)}G=null}
+ app.addEventListener('touchstart',e=>{off();if($('#sh')||e.touches.length>1){if(settling)settling.finish();return}
+  const t=e.touches[0],tg=e.target;let caught=null,bx=0;
+  // catch a layer in flight: stop it where it is and carry on from there with this finger
+  if(settling&&settling.g&&settling.at){const s=settling,ms=s.stop();caught=s.g;bx=s.at(ms);caught.x=bx;flungAt=performance.now()}else if(settling)settling.finish();
+  const w=$('#st'),A=app.getBoundingClientRect();
+  if(!caught){if(w&&!w.classList.contains('on'))return;if(!w&&e.target.closest('.tabs'))return}
+  const sb=w?$('.sbody',w):$('#sc');G={tg,x0:t.clientX,y0:t.clientY,w,m:caught,bx,ax:0,ay:0,edge:t.clientX-A.left<=30,top:!!w&&sb&&sb.scrollTop<=0&&!moving(sb,300),glide:moving(sb),hs:hscroll(tg),pts:[]};
+  tg.addEventListener('touchmove',move,{passive:false});tg.addEventListener('touchend',end);tg.addEventListener('touchcancel',cancel)},{passive:true})})();
+function sheet(html,label,id){opener=document.activeElement;closeS(1);const w=document.createElement('div');w.className='shw';w.id='sh';if(id)w.dataset.k=id;
+ w.innerHTML=`<div class="scrim" data-a="close"></div><div class="sheet" role="dialog" aria-modal="true" aria-label="${label}" tabindex="-1"><div class="shh"><h2>${label}</h2><button class="x" data-a="close" aria-label="Close">${IC.x}</button></div><div class="sin g">${html}</div></div>`;
+ app.append(w);requestAnimationFrame(()=>requestAnimationFrame(()=>w.classList.add('open')));const sh=$('.sheet',w);sh.focus({preventScroll:true});dragSheet(w);
+ sh.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const f=$$('a,button',sh),a=f[0],z=f[f.length-1],c=document.activeElement;if(e.shiftKey&&(c===a||c===sh)){e.preventDefault();z.focus()}else if(!e.shiftKey&&c===z){e.preventDefault();a.focus()}})}
+// drag a sheet down by its header (or from the top of its content) to dismiss: past a quarter of its height or on a flick
+function dragSheet(w){const sh=$('.sheet',w),sin=$('.sin',w);let y0=null,t0=0,dy=0,pts=[];
+ sh.addEventListener('touchstart',e=>{if(!e.target.closest('.shh')&&sin.scrollTop>0)return;y0=e.touches[0].clientY;t0=performance.now();dy=0;pts=[]},{passive:true});
+ sh.addEventListener('touchmove',e=>{if(y0==null)return;dy=e.touches[0].clientY-y0;const tn=performance.now();pts.push([tn,dy]);while(pts.length&&tn-pts[0][0]>150)pts.shift();if(dy<=0){dy=0;sh.style.transform='';return}if(!e.target.closest('.shh')&&sin.scrollTop>0){y0=null;return}sh.style.transition='none';sh.style.transform=`translateY(${dy}px)`},{passive:true});
+ sh.addEventListener('touchend',()=>{if(y0==null)return;y0=null;const now=performance.now(),z=pts[pts.length-1],win=z?pts.filter(p=>z[0]-p[0]<=100):[],a=win[0],vel=z&&now-z[0]<100&&win.length>1&&z[0]>a[0]?(z[1]-a[1])/(z[0]-a[0]):0;sh.style.transition='';if(dy>sh.offsetHeight/4||vel>.4){closeS()}else sh.style.transform=''})}
+function closeS(q){const w=$('#sh');if(!w)return;w.classList.add('out');w.classList.remove('open');w.id='';const sh=$('.sheet',w);if(sh)sh.style.transform='';
+ const rm=()=>w.remove();sh&&!RM()?sh.addEventListener('transitionend',e=>{if(e.target===sh)rm()}):setTimeout(rm,220);setTimeout(rm,500);
+ if(!q&&w.dataset.k==='set'&&dirty&&!$('#st')&&mode==='paper'){dirty=false;keep();today();const b=$('[data-a="set"]');if(b)b.focus({preventScroll:true});return}
+ if(!q&&opener&&document.contains(opener))opener.focus({preventScroll:true})}
+function who(){const it=E.items[cur],c=it.c,l=c.L+c.LL,r=c.LR+c.R,t=it.src.filter(s=>s.t).length,rows=a=>a.map(s=>`<a href="${s.u}" target="_blank" rel="noopener"><span>${s.n}</span><span aria-hidden="true">↗</span></a>`).join('');
+ const g=TO.map(k=>[k,it.src.filter(s=>s.t===k)]).filter(x=>x[1].length),u=it.src.filter(s=>!s.t);
+ const parts=it.framing?it.framing.split(/(?<=[.”])\s+(?=The )/):[];
+ const head=t?(l&&!r?'Only left-leaning and center sources here.':r&&!l?'Only right-leaning and center sources here.':!l&&!r?'Center sources only.':[[l,'left'],[c.C,'center'],[r,'right']].filter(x=>x[0]).map(x=>x[0]+' '+x[1]).join(', ')+'.'):'None of these outlets is rated.';
+ sheet(`<p>${head}</p><div class="bb">${bar(it)}</div>${parts.length?`<span class="lbl">How each side framed it</span><div class="cmp">${parts.map(p=>`<div>${p}</div>`).join('')}</div>`:''}${g.map(([k,a])=>`<div class="tg"><div class="kick" style="--tc:${COL[k]}"><i></i>${TN[k]}</div>${rows(a)}</div>`).join('')}${u.length?`<div class="tg"><div class="kick" style="--tc:var(--fill2)"><i></i>Documents and unrated</div>${rows(u)}</div>`:''}<p class="small">Counts are the sources this paper verified, not total coverage. Tiers rate outlets, not articles.</p>`,'Who covered this')}
+function settings(){
+ sheet(`<span class="lbl">Text size</span><div class="tsz"><button data-a="fs-" class="s" aria-label="Smaller text">A</button><output id="fv">${Math.round(S.fs*100)}%</output><button data-a="fs+" class="b" aria-label="Larger text">A</button></div>
+ <span class="lbl">Read these first</span><div class="caps">${ALLSEC.map(n=>`<button data-like="${n}" aria-pressed="${S.like.includes(n)}">${short(n)}</button>`).join('')}</div><p class="small">Sections you pick move up the paper.</p>`,'Reading settings','set')}
+// Contents, as Apple Books lays out a book's: the edition's size, then each section with its stories numbered in
+// reading order; a story opens from here and swiping carries on in the same order.
+function contents(){let k=0;sheet(`<p class="cmeta tn">No. ${E.no} · ${E.items.length} stories · ${Math.max(1,Math.round(E.min))} min read</p>${secs(E).map(g=>`<section class="cgrp" aria-label="${esc(nm(g.name))}"><h3 class="csec">${g.name}</h3>${g.rows.map(([it,i])=>`<button class="crow" data-open="${i}"><span class="cn tn" aria-hidden="true">${++k}</span><span class="ch">${it.h}</span></button>`).join('')}</section>`).join('')}`,'Contents')}
+function fs(d){const i=Math.max(0,Math.min(FS.length-1,FS.indexOf(S.fs)+d));S.fs=FS[i];document.documentElement.style.setProperty('--fs',S.fs);save();const v=$('#fv');if(v)v.textContent=Math.round(S.fs*100)+'%'}
+app.addEventListener('click',ev=>{const T=ev.target;if(performance.now()-flungAt<200){ev.preventDefault();return}
+ const g=T.closest('.gloss');if(g){const b=g.querySelector('.gloss-body'),k=b.querySelector('.gloss-kind');sheet(`<div class="kick">${k?k.textContent:''}</div><h3 style="margin-top:6px">${g.firstChild.textContent}</h3><p>${b.textContent.replace(k?k.textContent:'','')}</p>`,'Note');return}
+ const s=T.closest('[data-s]');if(s){story(+s.dataset.s,s);return}
+ const o=T.closest('[data-open]');if(o){closeS(1);setTimeout(()=>story(+o.dataset.open,$('[data-a="contents"]')),RM()?0:200);return}
+ const e=T.closest('[data-ed]');if(e){openEdition(+e.dataset.ed);return}
+ const go=T.closest('[data-go]');if(go){const n=document.getElementById(go.dataset.go),tb=$('.tabs');if(tb)tb.classList.remove('away');jumping=1;jumpTick();n&&n.scrollIntoView({behavior:RM()?'auto':'smooth'});return}
+ const ap=T.closest('[data-appear]');if(ap){S.appear=ap.dataset.appear;save();theme();$$('[data-appear]').forEach(b=>b.setAttribute('aria-pressed',b===ap));return}
+ const l=T.closest('[data-like]');if(l){const n=l.dataset.like,i=S.like.indexOf(n);i<0?S.like.push(n):S.like.splice(i,1);l.setAttribute('aria-pressed',i<0);save();dirty=true;return}
+ const a=T.closest('[data-a]');if(!a)return;const k=a.dataset.a;
+ if(k==='close')closeS();
+ else if(k==='closest')closest();
+ else if(k==='today'){if(tab==='today'&&E===ED[0]){$('#sc').scrollTo({top:0,behavior:RM()?'auto':'smooth'});return}if(tab==='past'&&mode==='archive'&&nav(1))return;keep();tab='today';E=ED[0];today()}
+ else if(k==='past'&&a.closest('.nb')){backToPast()}
+ else if(k==='past'){if(tab==='past'&&mode==='archive'){$('#sc').scrollTo({top:0,behavior:RM()?'auto':'smooth'});return}if(tab==='today'&&E===ED[0]?nav(-1):nav(1))return;past()}
+ else if(k==='contents')contents();else if(k==='set')settings();else if(k==='who')who();
+ else if(k==='full'){const fb=$('#fb');fb.hidden=false;a.hidden=true;fb.classList.add('in');const p=$('.p',fb);if(p)p.focus({preventScroll:true})}
+ else if(k==='note')sheet(`<p>${E.note.replace(/^\s*Editor’s note\.?\s*/i,'')}</p>`,'Editor’s note');
+ else if(k==='fs+')fs(1);else if(k==='fs-')fs(-1)});
+document.addEventListener('keydown',e=>{if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&$('#st')&&!$('#sh')&&!/INPUT|TEXTAREA/.test(e.target.tagName)){e.preventDefault();page(e.key==='ArrowRight'?1:-1);return}if(e.key==='Escape'){if($('#sh'))closeS();else if($('#st'))closest();else if(tab==='past'&&mode==='paper')backToPast(0)}if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gloss')){e.preventDefault();e.target.click()}});
+const nyNow=()=>{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hour12:false}).formatToParts(new Date()),g=t=>p.find(x=>x.type===t).value;return{date:`${g('year')}-${g('month')}-${g('day')}`,hour:+g('hour')%24}};
+const newer=async()=>{const r=await fetch('latest.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();return j.build!==window.__B};
+const reload=()=>{keep();try{sessionStorage.quick=1}catch(e){}location.reload()};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&!$('#st')&&!$('#sh'))newer().then(n=>{if(n&&!$('#st'))reload()}).catch(()=>{})});
+// pull down at the top of Today to look for a newer paper: the sun rises as you pull
+function ptr(sc){if(E!==ED[0])return;const v=V(),el=document.createElement('div');el.className='ptr';el.setAttribute('role','status');el.innerHTML='<i></i><span></span>';v.append(el);const sun=$('i',el),tx=$('span',el);let y0=null,x0=0,d=0,on=0,busy=0;
+ const set=(y,an)=>{sc.style.transition=an?'transform .36s var(--ease)':'none';sc.style.transform=y?`translateY(${y}px)`:'';el.style.opacity=Math.min(1,y/46);sun.style.setProperty('--r',Math.min(1,y/64))};
+ sc.addEventListener('touchstart',e=>{y0=!busy&&sc.scrollTop<=0&&e.touches.length===1?e.touches[0].clientY:null;x0=e.touches[0].clientX;d=0;on=0},{passive:true});
+ sc.addEventListener('touchmove',e=>{if(y0==null)return;const y=e.touches[0].clientY-y0,x=Math.abs(e.touches[0].clientX-x0);if(!on){if(y<-4||x>12&&x>y){y0=null;return}if(y<8)return;on=1}
+  if(e.cancelable)e.preventDefault();d=Math.max(0,rb(y-8,300));tx.textContent=d>=64?'Let go to refresh':'';set(d)},{passive:false});
+ const end=async()=>{if(y0==null||!on){y0=null;return}y0=null;on=0;flungAt=performance.now();if(d<64){set(0,1);return}busy=1;set(64,1);el.classList.add('go');tx.textContent='Checking';
+  const t=performance.now();let n=null;try{n=await newer()}catch(e){}await new Promise(r=>setTimeout(r,Math.max(0,600-(performance.now()-t))));
+  if(n){reload();return}tx.textContent=n===false?'You have the latest paper':'No connection. Try again';el.classList.remove('go');setTimeout(()=>{set(0,1);busy=0},1100)};
+ sc.addEventListener('touchend',end);sc.addEventListener('touchcancel',()=>{if(on)set(0,1);y0=null;on=0})}
+if(!!navigator.serviceWorker&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').then(r=>{const keepImgs=ED.flatMap(e=>e.items.map(x=>x.img).filter(Boolean));navigator.serviceWorker.ready.then(s=>s.active&&s.active.postMessage({keep:keepImgs,warm:ED[0].items.map(x=>x.img).concat(ED.map(e=>e.cover)).filter(Boolean).map(u=>new URL(u,location.href).href)}))}).catch(()=>{})}
+addEventListener('pagehide',keep);S.pos[ED[0].date]=0;today();window.LI&&LI.ready();
+
+</script></body></html>
