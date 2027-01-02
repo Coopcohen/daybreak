@@ -1,5 +1,5 @@
 /* Page: network first, the saved copy after a second, offline, or when the host answers with an error. Photos, older papers and lessons: saved once fetched. Audio goes straight to the network. */
-const V='newsflash-fd8952daf0',D='newsflash-data',SHELL=['./','./manifest.webmanifest','./icons/icon-192.png','./fonts/inter.woff2'];
+const V='newsflash-37246cbf63',D='newsflash-data',SHELL=['./','./manifest.webmanifest','./icons/icon-192.png','./fonts/inter.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==D).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||/\/audio\/|latest\.json$/.test(u.pathname))return;
